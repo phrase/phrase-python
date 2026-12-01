@@ -81,8 +81,7 @@ class TranslationCreateParameters(object):
             self.locale_id = locale_id
         if key_id is not None:
             self.key_id = key_id
-        if content is not None:
-            self.content = content
+        self.content = content
         if plural_suffix is not None:
             self.plural_suffix = plural_suffix
         if unverified is not None:
@@ -169,7 +168,7 @@ class TranslationCreateParameters(object):
     def content(self):
         """Gets the content of this TranslationCreateParameters.  # noqa: E501
 
-        Translation content  # noqa: E501
+        Translation content. Send an empty string or `null` to create the translation with empty content. The Phrase CLI drops `null` values before sending, so use an empty string there.  # noqa: E501
 
         :return: The content of this TranslationCreateParameters.  # noqa: E501
         :rtype: str
@@ -180,7 +179,7 @@ class TranslationCreateParameters(object):
     def content(self, content):
         """Sets the content of this TranslationCreateParameters.
 
-        Translation content  # noqa: E501
+        Translation content. Send an empty string or `null` to create the translation with empty content. The Phrase CLI drops `null` values before sending, so use an empty string there.  # noqa: E501
 
         :param content: The content of this TranslationCreateParameters.  # noqa: E501
         :type: str

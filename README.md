@@ -575,6 +575,7 @@ Class | Method | HTTP request | Description
  - [LocaleDownloadResult](docs/LocaleDownloadResult.md)
  - [LocalePreview](docs/LocalePreview.md)
  - [LocalePreview1](docs/LocalePreview1.md)
+ - [LocalePreviewGlobal](docs/LocalePreviewGlobal.md)
  - [LocaleReport](docs/LocaleReport.md)
  - [LocaleStatistics](docs/LocaleStatistics.md)
  - [LocaleTeamPreview](docs/LocaleTeamPreview.md)

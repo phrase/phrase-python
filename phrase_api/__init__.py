@@ -211,6 +211,7 @@ from phrase_api.models.locale_download_params import LocaleDownloadParams
 from phrase_api.models.locale_download_result import LocaleDownloadResult
 from phrase_api.models.locale_preview import LocalePreview
 from phrase_api.models.locale_preview1 import LocalePreview1
+from phrase_api.models.locale_preview_global import LocalePreviewGlobal
 from phrase_api.models.locale_report import LocaleReport
 from phrase_api.models.locale_statistics import LocaleStatistics
 from phrase_api.models.locale_team_preview import LocaleTeamPreview

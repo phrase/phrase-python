@@ -34,7 +34,7 @@ class JobTemplateLocales(object):
     openapi_types = {
         'id': 'str',
         'job_template': 'JobTemplatePreview',
-        'locale': 'LocalePreview',
+        'locale': 'LocalePreviewGlobal',
         'users': 'List[LocaleUserPreview]',
         'teams': 'List[LocaleTeamPreview]'
     }
@@ -119,7 +119,7 @@ class JobTemplateLocales(object):
 
 
         :return: The locale of this JobTemplateLocales.  # noqa: E501
-        :rtype: LocalePreview
+        :rtype: LocalePreviewGlobal
         """
         return self._locale
 
@@ -129,7 +129,7 @@ class JobTemplateLocales(object):
 
 
         :param locale: The locale of this JobTemplateLocales.  # noqa: E501
-        :type: LocalePreview
+        :type: LocalePreviewGlobal
         """
 
         self._locale = locale

@@ -5,7 +5,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **id** | **str** |  | [optional] 
 **job_template** | [**JobTemplatePreview**](JobTemplatePreview.md) |  | [optional] 
-**locale** | [**LocalePreview**](LocalePreview.md) |  | [optional] 
+**locale** | [**LocalePreviewGlobal**](LocalePreviewGlobal.md) |  | [optional] 
 **users** | [**List[LocaleUserPreview]**](LocaleUserPreview.md) |  | [optional] 
 **teams** | [**List[LocaleTeamPreview]**](LocaleTeamPreview.md) |  | [optional] 
 

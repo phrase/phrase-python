@@ -156,6 +156,7 @@ docs/LocaleDownloadResult.md
 docs/LocaleDownloadsApi.md
 docs/LocalePreview.md
 docs/LocalePreview1.md
+docs/LocalePreviewGlobal.md
 docs/LocaleReport.md
 docs/LocaleStatistics.md
 docs/LocaleTeamPreview.md
@@ -513,6 +514,7 @@ phrase_api/models/locale_download_params.py
 phrase_api/models/locale_download_result.py
 phrase_api/models/locale_preview.py
 phrase_api/models/locale_preview1.py
+phrase_api/models/locale_preview_global.py
 phrase_api/models/locale_report.py
 phrase_api/models/locale_statistics.py
 phrase_api/models/locale_team_preview.py
@@ -804,6 +806,7 @@ test/test_locale_download_result.py
 test/test_locale_downloads_api.py
 test/test_locale_preview.py
 test/test_locale_preview1.py
+test/test_locale_preview_global.py
 test/test_locale_report.py
 test/test_locale_statistics.py
 test/test_locale_team_preview.py

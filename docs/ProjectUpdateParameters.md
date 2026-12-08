@@ -38,6 +38,7 @@ Name | Type | Description | Notes
 **smart_suggest_use_machine_translation** | **bool** | (Optional) Allow Smart Suggest to source suggestions from machine translation. | [optional] 
 **translation_keys_sort_collation** | **str** | (Optional) Collation used when sorting translation keys alphabetically. | [optional] 
 **cldr_version** | **str** | (Optional) CLDR plural-rule version used by the project. Pass &#x60;legacy&#x60; for pre-CLDR pluralization behaviour, or a CLDR version string such as &#x60;cldr48&#x60;. Also used as the default version for the ICU skeleton endpoint (&#x60;POST /icu/skeleton&#x60;) when its own &#x60;cldr_version&#x60; parameter is omitted. | [optional] 
+**content_group_id** | **str** | Identifier of a Content group to connect to this project. Send an empty string to remove the content group. The group must be a user group within the account&#39;s organization; system groups are not allowed. Omitting this field leaves the content group unchanged. An unchanged value is not re-verified against Control Hub.  | [optional] 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

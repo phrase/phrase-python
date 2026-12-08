@@ -45,7 +45,7 @@ class TestProjectUpdateParameters(unittest.TestCase):
                 shares_translation_memory = True, 
                 tm_ids = ["abcd1234cdef1234abcd1234cdef1234"], 
                 term_base_ids = ["abcd1234cdef1234abcd1234cdef1234"], 
-                project_image = '[B@40f2b5ae', 
+                project_image = '[B@a200a54', 
                 remove_project_image = False, 
                 workflow = 'review', 
                 machine_translation_enabled = True, 
@@ -71,7 +71,8 @@ class TestProjectUpdateParameters(unittest.TestCase):
                 smart_suggest_use_glossary = True, 
                 smart_suggest_use_machine_translation = True, 
                 translation_keys_sort_collation = 'unicode_ci', 
-                cldr_version = 'legacy'
+                cldr_version = 'legacy', 
+                content_group_id = 'b4f1e2a3-1234-5678-abcd-ef0123456789'
             )
         else :
             return ProjectUpdateParameters(

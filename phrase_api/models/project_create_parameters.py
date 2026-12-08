@@ -67,7 +67,8 @@ class ProjectCreateParameters(object):
         'translation_keys_sort_collation': 'str',
         'default_encoding': 'str',
         'cldr_version': 'str',
-        'placeholder_styles': 'List[str]'
+        'placeholder_styles': 'List[str]',
+        'content_group_id': 'str'
     }
 
     attribute_map = {
@@ -106,10 +107,11 @@ class ProjectCreateParameters(object):
         'translation_keys_sort_collation': 'translation_keys_sort_collation',
         'default_encoding': 'default_encoding',
         'cldr_version': 'cldr_version',
-        'placeholder_styles': 'placeholder_styles'
+        'placeholder_styles': 'placeholder_styles',
+        'content_group_id': 'content_group_id'
     }
 
-    def __init__(self, name=None, main_format=None, media=None, shares_translation_memory=None, tm_ids=None, term_base_ids=None, project_image=None, remove_project_image=None, account_id=None, point_of_contact=None, source_project_id=None, workflow=None, machine_translation_enabled=None, enable_branching=None, protect_master_branch=None, enable_all_data_type_translation_keys_for_translators=None, enable_icu_message_format=None, zero_plural_form_enabled=None, autotranslate_enabled=None, autotranslate_check_new_translation_keys=None, autotranslate_check_new_uploads=None, autotranslate_check_new_locales=None, autotranslate_mark_as_unverified=None, autotranslate_use_machine_translation=None, autotranslate_use_translation_memory=None, autotranslate_overwrite_unverified_translations=None, fallback_for_unverified_translations=None, autocomplete_job_enabled=None, job_locking_enabled=None, smart_suggest_enabled=None, smart_suggest_use_glossary=None, smart_suggest_use_machine_translation=None, translation_keys_sort_collation=None, default_encoding=None, cldr_version=None, placeholder_styles=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, name=None, main_format=None, media=None, shares_translation_memory=None, tm_ids=None, term_base_ids=None, project_image=None, remove_project_image=None, account_id=None, point_of_contact=None, source_project_id=None, workflow=None, machine_translation_enabled=None, enable_branching=None, protect_master_branch=None, enable_all_data_type_translation_keys_for_translators=None, enable_icu_message_format=None, zero_plural_form_enabled=None, autotranslate_enabled=None, autotranslate_check_new_translation_keys=None, autotranslate_check_new_uploads=None, autotranslate_check_new_locales=None, autotranslate_mark_as_unverified=None, autotranslate_use_machine_translation=None, autotranslate_use_translation_memory=None, autotranslate_overwrite_unverified_translations=None, fallback_for_unverified_translations=None, autocomplete_job_enabled=None, job_locking_enabled=None, smart_suggest_enabled=None, smart_suggest_use_glossary=None, smart_suggest_use_machine_translation=None, translation_keys_sort_collation=None, default_encoding=None, cldr_version=None, placeholder_styles=None, content_group_id=None, local_vars_configuration=None):  # noqa: E501
         """ProjectCreateParameters - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -151,6 +153,7 @@ class ProjectCreateParameters(object):
         self._default_encoding = None
         self._cldr_version = None
         self._placeholder_styles = None
+        self._content_group_id = None
         self.discriminator = None
 
         self.name = name
@@ -224,6 +227,7 @@ class ProjectCreateParameters(object):
             self.cldr_version = cldr_version
         if placeholder_styles is not None:
             self.placeholder_styles = placeholder_styles
+        self.content_group_id = content_group_id
 
     @property
     def name(self):
@@ -1066,6 +1070,29 @@ class ProjectCreateParameters(object):
         """
 
         self._placeholder_styles = placeholder_styles
+
+    @property
+    def content_group_id(self):
+        """Gets the content_group_id of this ProjectCreateParameters.  # noqa: E501
+
+        Identifier of a Content group to connect to this project. The group must be a user group within the account's organization; system groups are not allowed. Omit to create the project without a content group.   # noqa: E501
+
+        :return: The content_group_id of this ProjectCreateParameters.  # noqa: E501
+        :rtype: str
+        """
+        return self._content_group_id
+
+    @content_group_id.setter
+    def content_group_id(self, content_group_id):
+        """Sets the content_group_id of this ProjectCreateParameters.
+
+        Identifier of a Content group to connect to this project. The group must be a user group within the account's organization; system groups are not allowed. Omit to create the project without a content group.   # noqa: E501
+
+        :param content_group_id: The content_group_id of this ProjectCreateParameters.  # noqa: E501
+        :type: str
+        """
+
+        self._content_group_id = content_group_id
 
     def to_dict(self):
         """Returns the model properties as a dict"""

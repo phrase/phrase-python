@@ -77,7 +77,8 @@ class TestProjectDetails(unittest.TestCase):
 
 This project contains all marketing strings.', 
                     created_at = datetime.datetime.strptime('2013-10-20 19:20:30.00', '%Y-%m-%d %H:%M:%S.%f'), 
-                    updated_at = datetime.datetime.strptime('2013-10-20 19:20:30.00', '%Y-%m-%d %H:%M:%S.%f'), )
+                    updated_at = datetime.datetime.strptime('2013-10-20 19:20:30.00', '%Y-%m-%d %H:%M:%S.%f'), ), 
+                content_group_id = 'b4f1e2a3-1234-5678-abcd-ef0123456789'
             )
         else :
             return ProjectDetails(

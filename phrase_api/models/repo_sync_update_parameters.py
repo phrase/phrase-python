@@ -34,6 +34,7 @@ class RepoSyncUpdateParameters(object):
     openapi_types = {
         'name': 'str',
         'owner_id': 'str',
+        'access_token': 'str',
         'export_triggers': 'List[str]',
         'export_schedule': 'RepoSyncUpdateParametersExportSchedule'
     }
@@ -41,11 +42,12 @@ class RepoSyncUpdateParameters(object):
     attribute_map = {
         'name': 'name',
         'owner_id': 'owner_id',
+        'access_token': 'access_token',
         'export_triggers': 'export_triggers',
         'export_schedule': 'export_schedule'
     }
 
-    def __init__(self, name=None, owner_id=None, export_triggers=None, export_schedule=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, name=None, owner_id=None, access_token=None, export_triggers=None, export_schedule=None, local_vars_configuration=None):  # noqa: E501
         """RepoSyncUpdateParameters - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -53,6 +55,7 @@ class RepoSyncUpdateParameters(object):
 
         self._name = None
         self._owner_id = None
+        self._access_token = None
         self._export_triggers = None
         self._export_schedule = None
         self.discriminator = None
@@ -61,6 +64,8 @@ class RepoSyncUpdateParameters(object):
             self.name = name
         if owner_id is not None:
             self.owner_id = owner_id
+        if access_token is not None:
+            self.access_token = access_token
         if export_triggers is not None:
             self.export_triggers = export_triggers
         if export_schedule is not None:
@@ -111,6 +116,29 @@ class RepoSyncUpdateParameters(object):
         """
 
         self._owner_id = owner_id
+
+    @property
+    def access_token(self):
+        """Gets the access_token of this RepoSyncUpdateParameters.  # noqa: E501
+
+        New access token for the sync. Only accepted for syncs that connect via a personal or self-hosted access token. The new token must be able to access the same repository the sync is already configured for. Never returned in the response.   # noqa: E501
+
+        :return: The access_token of this RepoSyncUpdateParameters.  # noqa: E501
+        :rtype: str
+        """
+        return self._access_token
+
+    @access_token.setter
+    def access_token(self, access_token):
+        """Sets the access_token of this RepoSyncUpdateParameters.
+
+        New access token for the sync. Only accepted for syncs that connect via a personal or self-hosted access token. The new token must be able to access the same repository the sync is already configured for. Never returned in the response.   # noqa: E501
+
+        :param access_token: The access_token of this RepoSyncUpdateParameters.  # noqa: E501
+        :type: str
+        """
+
+        self._access_token = access_token
 
     @property
     def export_triggers(self):

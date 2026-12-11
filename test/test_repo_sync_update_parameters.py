@@ -39,6 +39,7 @@ class TestRepoSyncUpdateParameters(unittest.TestCase):
             return RepoSyncUpdateParameters(
                 name = '', 
                 owner_id = '', 
+                access_token = '', 
                 export_triggers = [
                     'schedule'
                     ], 

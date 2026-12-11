@@ -40,7 +40,7 @@ class TestScreenshotUpdateParameters(unittest.TestCase):
                 branch = 'my-feature-branch', 
                 name = 'A screenshot name', 
                 description = 'A screenshot description', 
-                filename = '[B@347e6bc6'
+                filename = '[B@25e79799'
             )
         else :
             return ScreenshotUpdateParameters(

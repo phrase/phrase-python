@@ -957,7 +957,7 @@ class RepoSyncsApi(object):
     def repo_sync_update(self, account_id, id, repo_sync_update_parameters, **kwargs):  # noqa: E501
         """Update a repo sync  # noqa: E501
 
-        Update settings for an existing Repo Sync. Sending `owner_id`, `export_triggers`, or `export_schedule` requires the caller to have `manage_github_sync?` permission on the project (returns `403` otherwise). Sending `export_triggers` or `export_schedule` when the automatic export feature is not enabled for the account returns `422`.   # noqa: E501
+        Update settings for an existing Repo Sync. Sending `owner_id`, `export_triggers`, or `export_schedule` requires the caller to have `manage_github_sync?` permission on the project (returns `403` otherwise). Sending `export_triggers` or `export_schedule` when the automatic export feature is not enabled for the account returns `422`. Sending `access_token` replaces the token used to authenticate with the repository host. Accepted only for syncs that connect via a personal or self-hosted access token; returns `422` for syncs that use GitHub App or Bitbucket OAuth authentication. The new token must be able to access the same repository the sync is already configured for. The token is not returned in any response.   # noqa: E501
         This method makes a synchronous HTTP request by default. To make an
         asynchronous HTTP request, please pass async_req=True
         >>> thread = api.repo_sync_update(account_id, id, repo_sync_update_parameters, async_req=True)
@@ -985,7 +985,7 @@ class RepoSyncsApi(object):
     def repo_sync_update_with_http_info(self, account_id, id, repo_sync_update_parameters, **kwargs):  # noqa: E501
         """Update a repo sync  # noqa: E501
 
-        Update settings for an existing Repo Sync. Sending `owner_id`, `export_triggers`, or `export_schedule` requires the caller to have `manage_github_sync?` permission on the project (returns `403` otherwise). Sending `export_triggers` or `export_schedule` when the automatic export feature is not enabled for the account returns `422`.   # noqa: E501
+        Update settings for an existing Repo Sync. Sending `owner_id`, `export_triggers`, or `export_schedule` requires the caller to have `manage_github_sync?` permission on the project (returns `403` otherwise). Sending `export_triggers` or `export_schedule` when the automatic export feature is not enabled for the account returns `422`. Sending `access_token` replaces the token used to authenticate with the repository host. Accepted only for syncs that connect via a personal or self-hosted access token; returns `422` for syncs that use GitHub App or Bitbucket OAuth authentication. The new token must be able to access the same repository the sync is already configured for. The token is not returned in any response.   # noqa: E501
         This method makes a synchronous HTTP request by default. To make an
         asynchronous HTTP request, please pass async_req=True
         >>> thread = api.repo_sync_update_with_http_info(account_id, id, repo_sync_update_parameters, async_req=True)

@@ -35,21 +35,20 @@ class KeysFigmaAttachmentsApi(object):
             api_client = ApiClient()
         self.api_client = api_client
 
-    def figma_attachment_attach_to_key(self, project_id, figma_attachment_id, id, **kwargs):  # noqa: E501
+    def figma_attachment_attach_to_key(self, project_id, figma_attachment_id, figma_attachment_keys_create_parameters, **kwargs):  # noqa: E501
         """Attach the Figma attachment to a key  # noqa: E501
 
-        Attach the Figma attachment to a key  # noqa: E501
+        Attach the Figma attachment to a key.  # noqa: E501
         This method makes a synchronous HTTP request by default. To make an
         asynchronous HTTP request, please pass async_req=True
-        >>> thread = api.figma_attachment_attach_to_key(project_id, figma_attachment_id, id, async_req=True)
+        >>> thread = api.figma_attachment_attach_to_key(project_id, figma_attachment_id, figma_attachment_keys_create_parameters, async_req=True)
         >>> result = thread.get()
 
         :param async_req bool: execute request asynchronously
         :param str project_id: Project ID (required)
         :param str figma_attachment_id: Figma attachment ID (required)
-        :param str id: ID (required)
+        :param FigmaAttachmentKeysCreateParameters figma_attachment_keys_create_parameters: (required)
         :param str x_phrase_app_otp: Two-Factor-Authentication token (optional)
-        :param str branch: specify the branch to use
         :param _preload_content: if False, the urllib3.HTTPResponse object will
                                  be returned without reading/decoding response
                                  data. Default is True.
@@ -62,23 +61,22 @@ class KeysFigmaAttachmentsApi(object):
                  returns the request thread.
         """
         kwargs['_return_http_data_only'] = True
-        return self.figma_attachment_attach_to_key_with_http_info(project_id, figma_attachment_id, id, **kwargs)  # noqa: E501
+        return self.figma_attachment_attach_to_key_with_http_info(project_id, figma_attachment_id, figma_attachment_keys_create_parameters, **kwargs)  # noqa: E501
 
-    def figma_attachment_attach_to_key_with_http_info(self, project_id, figma_attachment_id, id, **kwargs):  # noqa: E501
+    def figma_attachment_attach_to_key_with_http_info(self, project_id, figma_attachment_id, figma_attachment_keys_create_parameters, **kwargs):  # noqa: E501
         """Attach the Figma attachment to a key  # noqa: E501
 
-        Attach the Figma attachment to a key  # noqa: E501
+        Attach the Figma attachment to a key.  # noqa: E501
         This method makes a synchronous HTTP request by default. To make an
         asynchronous HTTP request, please pass async_req=True
-        >>> thread = api.figma_attachment_attach_to_key_with_http_info(project_id, figma_attachment_id, id, async_req=True)
+        >>> thread = api.figma_attachment_attach_to_key_with_http_info(project_id, figma_attachment_id, figma_attachment_keys_create_parameters, async_req=True)
         >>> result = thread.get()
 
         :param async_req bool: execute request asynchronously
         :param str project_id: Project ID (required)
         :param str figma_attachment_id: Figma attachment ID (required)
-        :param str id: ID (required)
+        :param FigmaAttachmentKeysCreateParameters figma_attachment_keys_create_parameters: (required)
         :param str x_phrase_app_otp: Two-Factor-Authentication token (optional)
-        :param str branch: specify the branch to use
         :param _return_http_data_only: response data without head status code
                                        and headers
         :param _preload_content: if False, the urllib3.HTTPResponse object will
@@ -98,9 +96,8 @@ class KeysFigmaAttachmentsApi(object):
         all_params = [
             'project_id',
             'figma_attachment_id',
-            'id',
-            'x_phrase_app_otp',
-            'branch'
+            'figma_attachment_keys_create_parameters',
+            'x_phrase_app_otp'
         ]
         all_params.extend(
             [
@@ -127,10 +124,10 @@ class KeysFigmaAttachmentsApi(object):
         if self.api_client.client_side_validation and ('figma_attachment_id' not in local_var_params or  # noqa: E501
                                                         local_var_params['figma_attachment_id'] is None):  # noqa: E501
             raise ApiValueError("Missing the required parameter `figma_attachment_id` when calling `figma_attachment_attach_to_key`")  # noqa: E501
-        # verify the required parameter 'id' is set
-        if self.api_client.client_side_validation and ('id' not in local_var_params or  # noqa: E501
-                                                        local_var_params['id'] is None):  # noqa: E501
-            raise ApiValueError("Missing the required parameter `id` when calling `figma_attachment_attach_to_key`")  # noqa: E501
+        # verify the required parameter 'figma_attachment_keys_create_parameters' is set
+        if self.api_client.client_side_validation and ('figma_attachment_keys_create_parameters' not in local_var_params or  # noqa: E501
+                                                        local_var_params['figma_attachment_keys_create_parameters'] is None):  # noqa: E501
+            raise ApiValueError("Missing the required parameter `figma_attachment_keys_create_parameters` when calling `figma_attachment_attach_to_key`")  # noqa: E501
 
         collection_formats = {}
 
@@ -139,12 +136,8 @@ class KeysFigmaAttachmentsApi(object):
             path_params['project_id'] = local_var_params['project_id']  # noqa: E501
         if 'figma_attachment_id' in local_var_params:
             path_params['figma_attachment_id'] = local_var_params['figma_attachment_id']  # noqa: E501
-        if 'id' in local_var_params:
-            path_params['id'] = local_var_params['id']  # noqa: E501
 
         query_params = []
-        if 'branch' in local_var_params and local_var_params['branch'] is not None:  # noqa: E501
-            query_params.append(('branch', local_var_params['branch']))  # noqa: E501
 
         header_params = {}
         if 'x_phrase_app_otp' in local_var_params:
@@ -154,6 +147,16 @@ class KeysFigmaAttachmentsApi(object):
         local_var_files = {}
 
         body_params = None
+        if 'figma_attachment_keys_create_parameters' in local_var_params:
+            body_params = local_var_params['figma_attachment_keys_create_parameters']
+        # HTTP header `Accept`
+        header_params['Accept'] = self.api_client.select_header_accept(
+            ['application/json'])  # noqa: E501
+
+        # HTTP header `Content-Type`
+        header_params['Content-Type'] = self.api_client.select_header_content_type(  # noqa: E501
+            ['application/json'])  # noqa: E501
+
         # Authentication setting
         auth_settings = ['Basic', 'Token']  # noqa: E501
 

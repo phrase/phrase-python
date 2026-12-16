@@ -46,7 +46,7 @@ class TestKeyUpdateParameters(unittest.TestCase):
                 data_type = 'number', 
                 tags = 'awesome-feature,needs-proofreading', 
                 max_characters_allowed = 140, 
-                screenshot = '[B@633c8fc6', 
+                screenshot = '[B@28cfdcb', 
                 remove_screenshot = True, 
                 unformatted = True, 
                 xml_space_preserve = True, 

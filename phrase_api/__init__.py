@@ -141,6 +141,7 @@ from phrase_api.models.error import Error
 from phrase_api.models.error_error import ErrorError
 from phrase_api.models.figma_attachment import FigmaAttachment
 from phrase_api.models.figma_attachment_create_parameters import FigmaAttachmentCreateParameters
+from phrase_api.models.figma_attachment_keys_create_parameters import FigmaAttachmentKeysCreateParameters
 from phrase_api.models.figma_attachment_update_parameters import FigmaAttachmentUpdateParameters
 from phrase_api.models.format import Format
 from phrase_api.models.glossary import Glossary

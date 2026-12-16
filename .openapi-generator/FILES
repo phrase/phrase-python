@@ -68,6 +68,7 @@ docs/Error.md
 docs/ErrorError.md
 docs/FigmaAttachment.md
 docs/FigmaAttachmentCreateParameters.md
+docs/FigmaAttachmentKeysCreateParameters.md
 docs/FigmaAttachmentUpdateParameters.md
 docs/FigmaAttachmentsApi.md
 docs/Format.md
@@ -444,6 +445,7 @@ phrase_api/models/error.py
 phrase_api/models/error_error.py
 phrase_api/models/figma_attachment.py
 phrase_api/models/figma_attachment_create_parameters.py
+phrase_api/models/figma_attachment_keys_create_parameters.py
 phrase_api/models/figma_attachment_update_parameters.py
 phrase_api/models/format.py
 phrase_api/models/glossary.py
@@ -718,6 +720,7 @@ test/test_error.py
 test/test_error_error.py
 test/test_figma_attachment.py
 test/test_figma_attachment_create_parameters.py
+test/test_figma_attachment_keys_create_parameters.py
 test/test_figma_attachment_update_parameters.py
 test/test_figma_attachments_api.py
 test/test_format.py

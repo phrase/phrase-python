@@ -316,7 +316,7 @@ class RepoSyncCreateParameters(object):
     def access_token(self):
         """Gets the access_token of this RepoSyncCreateParameters.  # noqa: E501
 
-        Personal access token for the Git provider. Required when `connection_type` is `token` or `self_hosted`. Not used for `github_app`.  # noqa: E501
+        Personal access token for the git provider. Required when `connection_type` is `token` or `self_hosted`; not used for `github_app`. Accepted only when the request is authenticated via an `Authorization: Bearer` header or HTTP Basic credentials. When the request is authenticated via the `access_token` query or body parameter, this field is not accepted and the request returns `422`.   # noqa: E501
 
         :return: The access_token of this RepoSyncCreateParameters.  # noqa: E501
         :rtype: str
@@ -327,7 +327,7 @@ class RepoSyncCreateParameters(object):
     def access_token(self, access_token):
         """Sets the access_token of this RepoSyncCreateParameters.
 
-        Personal access token for the Git provider. Required when `connection_type` is `token` or `self_hosted`. Not used for `github_app`.  # noqa: E501
+        Personal access token for the git provider. Required when `connection_type` is `token` or `self_hosted`; not used for `github_app`. Accepted only when the request is authenticated via an `Authorization: Bearer` header or HTTP Basic credentials. When the request is authenticated via the `access_token` query or body parameter, this field is not accepted and the request returns `422`.   # noqa: E501
 
         :param access_token: The access_token of this RepoSyncCreateParameters.  # noqa: E501
         :type: str

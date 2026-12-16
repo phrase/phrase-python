@@ -121,7 +121,7 @@ class RepoSyncUpdateParameters(object):
     def access_token(self):
         """Gets the access_token of this RepoSyncUpdateParameters.  # noqa: E501
 
-        New access token for the sync. Only accepted for syncs that connect via a personal or self-hosted access token. The new token must be able to access the same repository the sync is already configured for. Never returned in the response.   # noqa: E501
+        Replaces the stored git provider access token. Only accepted for syncs that connect via a personal or self-hosted access token; returns `422` for syncs using other authentication methods. The new token must be able to access the same repository the sync is already configured for. When the request is authenticated via the `access_token` query or body parameter, this field is not applied and the stored token remains unchanged. Never returned in the response.   # noqa: E501
 
         :return: The access_token of this RepoSyncUpdateParameters.  # noqa: E501
         :rtype: str
@@ -132,7 +132,7 @@ class RepoSyncUpdateParameters(object):
     def access_token(self, access_token):
         """Sets the access_token of this RepoSyncUpdateParameters.
 
-        New access token for the sync. Only accepted for syncs that connect via a personal or self-hosted access token. The new token must be able to access the same repository the sync is already configured for. Never returned in the response.   # noqa: E501
+        Replaces the stored git provider access token. Only accepted for syncs that connect via a personal or self-hosted access token; returns `422` for syncs using other authentication methods. The new token must be able to access the same repository the sync is already configured for. When the request is authenticated via the `access_token` query or body parameter, this field is not applied and the stored token remains unchanged. Never returned in the response.   # noqa: E501
 
         :param access_token: The access_token of this RepoSyncUpdateParameters.  # noqa: E501
         :type: str

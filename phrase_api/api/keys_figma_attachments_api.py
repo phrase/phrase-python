@@ -179,7 +179,7 @@ class KeysFigmaAttachmentsApi(object):
     def figma_attachment_detach_from_key(self, project_id, figma_attachment_id, id, **kwargs):  # noqa: E501
         """Detach the Figma attachment from a key  # noqa: E501
 
-        Detach the Figma attachment from a key  # noqa: E501
+        Detach the Figma attachment from a key.  # noqa: E501
         This method makes a synchronous HTTP request by default. To make an
         asynchronous HTTP request, please pass async_req=True
         >>> thread = api.figma_attachment_detach_from_key(project_id, figma_attachment_id, id, async_req=True)
@@ -208,7 +208,7 @@ class KeysFigmaAttachmentsApi(object):
     def figma_attachment_detach_from_key_with_http_info(self, project_id, figma_attachment_id, id, **kwargs):  # noqa: E501
         """Detach the Figma attachment from a key  # noqa: E501
 
-        Detach the Figma attachment from a key  # noqa: E501
+        Detach the Figma attachment from a key.  # noqa: E501
         This method makes a synchronous HTTP request by default. To make an
         asynchronous HTTP request, please pass async_req=True
         >>> thread = api.figma_attachment_detach_from_key_with_http_info(project_id, figma_attachment_id, id, async_req=True)
@@ -295,6 +295,10 @@ class KeysFigmaAttachmentsApi(object):
         local_var_files = {}
 
         body_params = None
+        # HTTP header `Accept`
+        header_params['Accept'] = self.api_client.select_header_accept(
+            ['application/json'])  # noqa: E501
+
         # Authentication setting
         auth_settings = ['Basic', 'Token']  # noqa: E501
 

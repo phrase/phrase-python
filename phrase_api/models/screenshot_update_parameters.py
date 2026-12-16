@@ -92,7 +92,7 @@ class ScreenshotUpdateParameters(object):
     def name(self):
         """Gets the name of this ScreenshotUpdateParameters.  # noqa: E501
 
-        Name of the screenshot  # noqa: E501
+        Display name of the screenshot. Must be unique within the project (case-insensitive). Must not be empty. Omit to leave unchanged.  # noqa: E501
 
         :return: The name of this ScreenshotUpdateParameters.  # noqa: E501
         :rtype: str
@@ -103,7 +103,7 @@ class ScreenshotUpdateParameters(object):
     def name(self, name):
         """Sets the name of this ScreenshotUpdateParameters.
 
-        Name of the screenshot  # noqa: E501
+        Display name of the screenshot. Must be unique within the project (case-insensitive). Must not be empty. Omit to leave unchanged.  # noqa: E501
 
         :param name: The name of this ScreenshotUpdateParameters.  # noqa: E501
         :type: str
@@ -138,7 +138,7 @@ class ScreenshotUpdateParameters(object):
     def filename(self):
         """Gets the filename of this ScreenshotUpdateParameters.  # noqa: E501
 
-        Screenshot file  # noqa: E501
+        Ignored. The image file of an existing screenshot cannot be changed; delete the screenshot and create a new one instead.  # noqa: E501
 
         :return: The filename of this ScreenshotUpdateParameters.  # noqa: E501
         :rtype: bytearray
@@ -149,7 +149,7 @@ class ScreenshotUpdateParameters(object):
     def filename(self, filename):
         """Sets the filename of this ScreenshotUpdateParameters.
 
-        Screenshot file  # noqa: E501
+        Ignored. The image file of an existing screenshot cannot be changed; delete the screenshot and create a new one instead.  # noqa: E501
 
         :param filename: The filename of this ScreenshotUpdateParameters.  # noqa: E501
         :type: bytearray

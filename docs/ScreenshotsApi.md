@@ -39,8 +39,8 @@ with phrase_api.ApiClient(configuration) as api_client:
     filename = None # bytearray | Image file to upload. Accepted formats are JPEG (jpg/jpeg), GIF, and PNG. Maximum file size is 10 MB. Submitting an unsupported format or a file exceeding the size limit returns 422. (required)
     x_phrase_app_otp = 'x_phrase_app_otp_example' # str | Two-Factor-Authentication token (optional)
     branch = 'branch_example' # str | specify the branch to use
-    name = 'name_example' # str | Display name for the screenshot. Must be unique within the project (case-insensitive). When omitted, the name is derived from the uploaded filename.
-    description = 'description_example' # str | Optional free-text description of the screenshot.
+    name = 'name_example' # str | Display name of the screenshot. Must be unique within the project (case-insensitive). When omitted, the name is derived from the uploaded filename.
+    description = 'description_example' # str | Description of the screenshot. Optional.
 
     try:
         # Create a screenshot
@@ -59,8 +59,8 @@ Name | Type | Description  | Notes
  **filename** | **bytearray**| Image file to upload. Accepted formats are JPEG (jpg/jpeg), GIF, and PNG. Maximum file size is 10 MB. Submitting an unsupported format or a file exceeding the size limit returns 422. | 
  **x_phrase_app_otp** | **str**| Two-Factor-Authentication token (optional) | [optional] 
  **branch** | **str**| specify the branch to use | [optional] 
- **name** | **str**| Display name for the screenshot. Must be unique within the project (case-insensitive). When omitted, the name is derived from the uploaded filename. | [optional] 
- **description** | **str**| Optional free-text description of the screenshot. | [optional] 
+ **name** | **str**| Display name of the screenshot. Must be unique within the project (case-insensitive). When omitted, the name is derived from the uploaded filename. | [optional] 
+ **description** | **str**| Description of the screenshot. Optional. | [optional] 
 
 ### Return type
 
@@ -237,7 +237,7 @@ Name | Type | Description  | Notes
 
 Update a screenshot
 
-Update an existing screenshot.
+Updates the name or description of an existing screenshot. Omitted fields stay unchanged. The image file and the screenshot markers cannot be changed through this endpoint; to replace the image, delete the screenshot and create a new one. The name must be unique within the project (case-insensitive). 
 
 ### Example
 

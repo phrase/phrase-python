@@ -38,9 +38,9 @@ class TestScreenshotUpdateParameters(unittest.TestCase):
         if include_optional :
             return ScreenshotUpdateParameters(
                 branch = 'my-feature-branch', 
-                name = 'A screenshot name', 
-                description = 'A screenshot description', 
-                filename = '[B@2a6dab20'
+                name = 'home_screen', 
+                description = 'Main landing page hero section', 
+                filename = '[B@e447d2d'
             )
         else :
             return ScreenshotUpdateParameters(

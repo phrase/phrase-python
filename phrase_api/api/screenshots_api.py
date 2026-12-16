@@ -49,8 +49,8 @@ class ScreenshotsApi(object):
         :param bytearray filename: Image file to upload. Accepted formats are JPEG (jpg/jpeg), GIF, and PNG. Maximum file size is 10 MB. Submitting an unsupported format or a file exceeding the size limit returns 422. (required)
         :param str x_phrase_app_otp: Two-Factor-Authentication token (optional)
         :param str branch: specify the branch to use
-        :param str name: Display name for the screenshot. Must be unique within the project (case-insensitive). When omitted, the name is derived from the uploaded filename.
-        :param str description: Optional free-text description of the screenshot.
+        :param str name: Display name of the screenshot. Must be unique within the project (case-insensitive). When omitted, the name is derived from the uploaded filename.
+        :param str description: Description of the screenshot. Optional.
         :param _preload_content: if False, the urllib3.HTTPResponse object will
                                  be returned without reading/decoding response
                                  data. Default is True.
@@ -79,8 +79,8 @@ class ScreenshotsApi(object):
         :param bytearray filename: Image file to upload. Accepted formats are JPEG (jpg/jpeg), GIF, and PNG. Maximum file size is 10 MB. Submitting an unsupported format or a file exceeding the size limit returns 422. (required)
         :param str x_phrase_app_otp: Two-Factor-Authentication token (optional)
         :param str branch: specify the branch to use
-        :param str name: Display name for the screenshot. Must be unique within the project (case-insensitive). When omitted, the name is derived from the uploaded filename.
-        :param str description: Optional free-text description of the screenshot.
+        :param str name: Display name of the screenshot. Must be unique within the project (case-insensitive). When omitted, the name is derived from the uploaded filename.
+        :param str description: Description of the screenshot. Optional.
         :param _return_http_data_only: response data without head status code
                                        and headers
         :param _preload_content: if False, the urllib3.HTTPResponse object will
@@ -451,7 +451,7 @@ class ScreenshotsApi(object):
     def screenshot_update(self, project_id, id, screenshot_update_parameters, **kwargs):  # noqa: E501
         """Update a screenshot  # noqa: E501
 
-        Update an existing screenshot.  # noqa: E501
+        Updates the name or description of an existing screenshot. Omitted fields stay unchanged. The image file and the screenshot markers cannot be changed through this endpoint; to replace the image, delete the screenshot and create a new one. The name must be unique within the project (case-insensitive).   # noqa: E501
         This method makes a synchronous HTTP request by default. To make an
         asynchronous HTTP request, please pass async_req=True
         >>> thread = api.screenshot_update(project_id, id, screenshot_update_parameters, async_req=True)
@@ -479,7 +479,7 @@ class ScreenshotsApi(object):
     def screenshot_update_with_http_info(self, project_id, id, screenshot_update_parameters, **kwargs):  # noqa: E501
         """Update a screenshot  # noqa: E501
 
-        Update an existing screenshot.  # noqa: E501
+        Updates the name or description of an existing screenshot. Omitted fields stay unchanged. The image file and the screenshot markers cannot be changed through this endpoint; to replace the image, delete the screenshot and create a new one. The name must be unique within the project (case-insensitive).   # noqa: E501
         This method makes a synchronous HTTP request by default. To make an
         asynchronous HTTP request, please pass async_req=True
         >>> thread = api.screenshot_update_with_http_info(project_id, id, screenshot_update_parameters, async_req=True)

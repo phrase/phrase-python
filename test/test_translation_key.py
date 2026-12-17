@@ -43,6 +43,7 @@ class TestTranslationKey(unittest.TestCase):
                 name_hash = '', 
                 plural = True, 
                 use_ordinal_rules = True, 
+                max_characters_allowed = 56, 
                 tags = [
                     ''
                     ], 

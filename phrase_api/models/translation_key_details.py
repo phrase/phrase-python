@@ -38,6 +38,7 @@ class TranslationKeyDetails(object):
         'name_hash': 'str',
         'plural': 'bool',
         'use_ordinal_rules': 'bool',
+        'max_characters_allowed': 'int',
         'tags': 'List[str]',
         'data_type': 'str',
         'created_at': 'datetime',
@@ -45,7 +46,6 @@ class TranslationKeyDetails(object):
         'linked_key': 'TranslationKeyLinkedKey',
         'name_plural': 'str',
         'comments_count': 'int',
-        'max_characters_allowed': 'int',
         'screenshot_url': 'str',
         'unformatted': 'bool',
         'xml_space_preserve': 'bool',
@@ -62,6 +62,7 @@ class TranslationKeyDetails(object):
         'name_hash': 'name_hash',
         'plural': 'plural',
         'use_ordinal_rules': 'use_ordinal_rules',
+        'max_characters_allowed': 'max_characters_allowed',
         'tags': 'tags',
         'data_type': 'data_type',
         'created_at': 'created_at',
@@ -69,7 +70,6 @@ class TranslationKeyDetails(object):
         'linked_key': 'linked_key',
         'name_plural': 'name_plural',
         'comments_count': 'comments_count',
-        'max_characters_allowed': 'max_characters_allowed',
         'screenshot_url': 'screenshot_url',
         'unformatted': 'unformatted',
         'xml_space_preserve': 'xml_space_preserve',
@@ -79,7 +79,7 @@ class TranslationKeyDetails(object):
         'custom_metadata': 'custom_metadata'
     }
 
-    def __init__(self, id=None, name=None, description=None, name_hash=None, plural=None, use_ordinal_rules=None, tags=None, data_type=None, created_at=None, updated_at=None, linked_key=None, name_plural=None, comments_count=None, max_characters_allowed=None, screenshot_url=None, unformatted=None, xml_space_preserve=None, original_file=None, format_value_type=None, creator=None, custom_metadata=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, id=None, name=None, description=None, name_hash=None, plural=None, use_ordinal_rules=None, max_characters_allowed=None, tags=None, data_type=None, created_at=None, updated_at=None, linked_key=None, name_plural=None, comments_count=None, screenshot_url=None, unformatted=None, xml_space_preserve=None, original_file=None, format_value_type=None, creator=None, custom_metadata=None, local_vars_configuration=None):  # noqa: E501
         """TranslationKeyDetails - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -91,6 +91,7 @@ class TranslationKeyDetails(object):
         self._name_hash = None
         self._plural = None
         self._use_ordinal_rules = None
+        self._max_characters_allowed = None
         self._tags = None
         self._data_type = None
         self._created_at = None
@@ -98,7 +99,6 @@ class TranslationKeyDetails(object):
         self._linked_key = None
         self._name_plural = None
         self._comments_count = None
-        self._max_characters_allowed = None
         self._screenshot_url = None
         self._unformatted = None
         self._xml_space_preserve = None
@@ -120,6 +120,8 @@ class TranslationKeyDetails(object):
             self.plural = plural
         if use_ordinal_rules is not None:
             self.use_ordinal_rules = use_ordinal_rules
+        if max_characters_allowed is not None:
+            self.max_characters_allowed = max_characters_allowed
         if tags is not None:
             self.tags = tags
         if data_type is not None:
@@ -133,8 +135,6 @@ class TranslationKeyDetails(object):
             self.name_plural = name_plural
         if comments_count is not None:
             self.comments_count = comments_count
-        if max_characters_allowed is not None:
-            self.max_characters_allowed = max_characters_allowed
         if screenshot_url is not None:
             self.screenshot_url = screenshot_url
         if unformatted is not None:
@@ -275,6 +275,29 @@ class TranslationKeyDetails(object):
         """
 
         self._use_ordinal_rules = use_ordinal_rules
+
+    @property
+    def max_characters_allowed(self):
+        """Gets the max_characters_allowed of this TranslationKeyDetails.  # noqa: E501
+
+        Max. number of characters translations for this key can have.  # noqa: E501
+
+        :return: The max_characters_allowed of this TranslationKeyDetails.  # noqa: E501
+        :rtype: int
+        """
+        return self._max_characters_allowed
+
+    @max_characters_allowed.setter
+    def max_characters_allowed(self, max_characters_allowed):
+        """Sets the max_characters_allowed of this TranslationKeyDetails.
+
+        Max. number of characters translations for this key can have.  # noqa: E501
+
+        :param max_characters_allowed: The max_characters_allowed of this TranslationKeyDetails.  # noqa: E501
+        :type: int
+        """
+
+        self._max_characters_allowed = max_characters_allowed
 
     @property
     def tags(self):
@@ -422,27 +445,6 @@ class TranslationKeyDetails(object):
         """
 
         self._comments_count = comments_count
-
-    @property
-    def max_characters_allowed(self):
-        """Gets the max_characters_allowed of this TranslationKeyDetails.  # noqa: E501
-
-
-        :return: The max_characters_allowed of this TranslationKeyDetails.  # noqa: E501
-        :rtype: int
-        """
-        return self._max_characters_allowed
-
-    @max_characters_allowed.setter
-    def max_characters_allowed(self, max_characters_allowed):
-        """Sets the max_characters_allowed of this TranslationKeyDetails.
-
-
-        :param max_characters_allowed: The max_characters_allowed of this TranslationKeyDetails.  # noqa: E501
-        :type: int
-        """
-
-        self._max_characters_allowed = max_characters_allowed
 
     @property
     def screenshot_url(self):

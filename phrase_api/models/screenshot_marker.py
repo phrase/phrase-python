@@ -65,8 +65,7 @@ class ScreenshotMarker(object):
 
         if id is not None:
             self.id = id
-        if presentation is not None:
-            self.presentation = presentation
+        self.presentation = presentation
         if presentation_type is not None:
             self.presentation_type = presentation_type
         if created_at is not None:

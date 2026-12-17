@@ -9,6 +9,7 @@ Name | Type | Description | Notes
 **name_hash** | **str** |  | [optional] 
 **plural** | **bool** |  | [optional] 
 **use_ordinal_rules** | **bool** |  | [optional] 
+**max_characters_allowed** | **int** | Max. number of characters translations for this key can have. | [optional] 
 **tags** | **List[str]** |  | [optional] 
 **data_type** | **str** |  | [optional] 
 **created_at** | **datetime** |  | [optional] 

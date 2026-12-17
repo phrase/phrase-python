@@ -5,9 +5,9 @@ All URIs are relative to *https://api.phrase.com/v2*
 Method | HTTP request | Description
 ------------- | ------------- | -------------
 [**screenshot_marker_create**](ScreenshotMarkersApi.md#screenshot_marker_create) | **POST** /projects/{project_id}/screenshots/{screenshot_id}/markers | Create a screenshot marker
-[**screenshot_marker_delete**](ScreenshotMarkersApi.md#screenshot_marker_delete) | **DELETE** /projects/{project_id}/screenshots/{screenshot_id}/markers | Delete a screenshot marker
+[**screenshot_marker_delete**](ScreenshotMarkersApi.md#screenshot_marker_delete) | **DELETE** /projects/{project_id}/screenshots/{screenshot_id}/markers/{id} | Delete a screenshot marker
 [**screenshot_marker_show**](ScreenshotMarkersApi.md#screenshot_marker_show) | **GET** /projects/{project_id}/screenshots/{screenshot_id}/markers/{id} | Get a single screenshot marker
-[**screenshot_marker_update**](ScreenshotMarkersApi.md#screenshot_marker_update) | **PATCH** /projects/{project_id}/screenshots/{screenshot_id}/markers | Update a screenshot marker
+[**screenshot_marker_update**](ScreenshotMarkersApi.md#screenshot_marker_update) | **PATCH** /projects/{project_id}/screenshots/{screenshot_id}/markers/{id} | Update a screenshot marker
 [**screenshot_markers_list**](ScreenshotMarkersApi.md#screenshot_markers_list) | **GET** /projects/{project_id}/screenshots/{id}/markers | List screenshot markers
 
 
@@ -85,7 +85,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **screenshot_marker_delete**
-> screenshot_marker_delete(project_id, screenshot_id, x_phrase_app_otp=x_phrase_app_otp, branch=branch)
+> screenshot_marker_delete(project_id, screenshot_id, id, x_phrase_app_otp=x_phrase_app_otp, branch=branch)
 
 Delete a screenshot marker
 
@@ -110,12 +110,13 @@ with phrase_api.ApiClient(configuration) as api_client:
     api_instance = phrase_api.ScreenshotMarkersApi(api_client)
     project_id = 'project_id_example' # str | Project ID (required)
     screenshot_id = 'screenshot_id_example' # str | Screenshot ID (required)
+    id = 'id_example' # str | ID (required)
     x_phrase_app_otp = 'x_phrase_app_otp_example' # str | Two-Factor-Authentication token (optional)
     branch = 'my-feature-branch' # str | specify the branch to use
 
     try:
         # Delete a screenshot marker
-        api_instance.screenshot_marker_delete(project_id, screenshot_id, x_phrase_app_otp=x_phrase_app_otp, branch=branch)
+        api_instance.screenshot_marker_delete(project_id, screenshot_id, id, x_phrase_app_otp=x_phrase_app_otp, branch=branch)
     except ApiException as e:
         print("Exception when calling ScreenshotMarkersApi->screenshot_marker_delete: %s\n" % e)
 ```
@@ -127,6 +128,7 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **project_id** | **str**| Project ID | 
  **screenshot_id** | **str**| Screenshot ID | 
+ **id** | **str**| ID | 
  **x_phrase_app_otp** | **str**| Two-Factor-Authentication token (optional) | [optional] 
  **branch** | **str**| specify the branch to use | [optional] 
 
@@ -231,7 +233,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **screenshot_marker_update**
-> ScreenshotMarker screenshot_marker_update(project_id, screenshot_id, screenshot_marker_update_parameters, x_phrase_app_otp=x_phrase_app_otp)
+> ScreenshotMarker screenshot_marker_update(project_id, screenshot_id, id, screenshot_marker_update_parameters, x_phrase_app_otp=x_phrase_app_otp)
 
 Update a screenshot marker
 
@@ -256,12 +258,13 @@ with phrase_api.ApiClient(configuration) as api_client:
     api_instance = phrase_api.ScreenshotMarkersApi(api_client)
     project_id = 'project_id_example' # str | Project ID (required)
     screenshot_id = 'screenshot_id_example' # str | Screenshot ID (required)
+    id = 'id_example' # str | ID (required)
     screenshot_marker_update_parameters = phrase_api.ScreenshotMarkerUpdateParameters() # ScreenshotMarkerUpdateParameters |  (required)
     x_phrase_app_otp = 'x_phrase_app_otp_example' # str | Two-Factor-Authentication token (optional)
 
     try:
         # Update a screenshot marker
-        api_response = api_instance.screenshot_marker_update(project_id, screenshot_id, screenshot_marker_update_parameters, x_phrase_app_otp=x_phrase_app_otp)
+        api_response = api_instance.screenshot_marker_update(project_id, screenshot_id, id, screenshot_marker_update_parameters, x_phrase_app_otp=x_phrase_app_otp)
         pprint(api_response)
     except ApiException as e:
         print("Exception when calling ScreenshotMarkersApi->screenshot_marker_update: %s\n" % e)
@@ -274,6 +277,7 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **project_id** | **str**| Project ID | 
  **screenshot_id** | **str**| Screenshot ID | 
+ **id** | **str**| ID | 
  **screenshot_marker_update_parameters** | [**ScreenshotMarkerUpdateParameters**](ScreenshotMarkerUpdateParameters.md)|  | 
  **x_phrase_app_otp** | **str**| Two-Factor-Authentication token (optional) | [optional] 
 

@@ -176,18 +176,19 @@ class ScreenshotMarkersApi(object):
             _request_timeout=local_var_params.get('_request_timeout'),
             collection_formats=collection_formats)
 
-    def screenshot_marker_delete(self, project_id, screenshot_id, **kwargs):  # noqa: E501
+    def screenshot_marker_delete(self, project_id, screenshot_id, id, **kwargs):  # noqa: E501
         """Delete a screenshot marker  # noqa: E501
 
         Delete an existing screenshot marker.  # noqa: E501
         This method makes a synchronous HTTP request by default. To make an
         asynchronous HTTP request, please pass async_req=True
-        >>> thread = api.screenshot_marker_delete(project_id, screenshot_id, async_req=True)
+        >>> thread = api.screenshot_marker_delete(project_id, screenshot_id, id, async_req=True)
         >>> result = thread.get()
 
         :param async_req bool: execute request asynchronously
         :param str project_id: Project ID (required)
         :param str screenshot_id: Screenshot ID (required)
+        :param str id: ID (required)
         :param str x_phrase_app_otp: Two-Factor-Authentication token (optional)
         :param str branch: specify the branch to use
         :param _preload_content: if False, the urllib3.HTTPResponse object will
@@ -202,20 +203,21 @@ class ScreenshotMarkersApi(object):
                  returns the request thread.
         """
         kwargs['_return_http_data_only'] = True
-        return self.screenshot_marker_delete_with_http_info(project_id, screenshot_id, **kwargs)  # noqa: E501
+        return self.screenshot_marker_delete_with_http_info(project_id, screenshot_id, id, **kwargs)  # noqa: E501
 
-    def screenshot_marker_delete_with_http_info(self, project_id, screenshot_id, **kwargs):  # noqa: E501
+    def screenshot_marker_delete_with_http_info(self, project_id, screenshot_id, id, **kwargs):  # noqa: E501
         """Delete a screenshot marker  # noqa: E501
 
         Delete an existing screenshot marker.  # noqa: E501
         This method makes a synchronous HTTP request by default. To make an
         asynchronous HTTP request, please pass async_req=True
-        >>> thread = api.screenshot_marker_delete_with_http_info(project_id, screenshot_id, async_req=True)
+        >>> thread = api.screenshot_marker_delete_with_http_info(project_id, screenshot_id, id, async_req=True)
         >>> result = thread.get()
 
         :param async_req bool: execute request asynchronously
         :param str project_id: Project ID (required)
         :param str screenshot_id: Screenshot ID (required)
+        :param str id: ID (required)
         :param str x_phrase_app_otp: Two-Factor-Authentication token (optional)
         :param str branch: specify the branch to use
         :param _return_http_data_only: response data without head status code
@@ -237,6 +239,7 @@ class ScreenshotMarkersApi(object):
         all_params = [
             'project_id',
             'screenshot_id',
+            'id',
             'x_phrase_app_otp',
             'branch'
         ]
@@ -265,6 +268,10 @@ class ScreenshotMarkersApi(object):
         if self.api_client.client_side_validation and ('screenshot_id' not in local_var_params or  # noqa: E501
                                                         local_var_params['screenshot_id'] is None):  # noqa: E501
             raise ApiValueError("Missing the required parameter `screenshot_id` when calling `screenshot_marker_delete`")  # noqa: E501
+        # verify the required parameter 'id' is set
+        if self.api_client.client_side_validation and ('id' not in local_var_params or  # noqa: E501
+                                                        local_var_params['id'] is None):  # noqa: E501
+            raise ApiValueError("Missing the required parameter `id` when calling `screenshot_marker_delete`")  # noqa: E501
 
         collection_formats = {}
 
@@ -273,6 +280,8 @@ class ScreenshotMarkersApi(object):
             path_params['project_id'] = local_var_params['project_id']  # noqa: E501
         if 'screenshot_id' in local_var_params:
             path_params['screenshot_id'] = local_var_params['screenshot_id']  # noqa: E501
+        if 'id' in local_var_params:
+            path_params['id'] = local_var_params['id']  # noqa: E501
 
         query_params = []
         if 'branch' in local_var_params and local_var_params['branch'] is not None:  # noqa: E501
@@ -294,7 +303,7 @@ class ScreenshotMarkersApi(object):
         auth_settings = ['Basic', 'Token']  # noqa: E501
 
         return self.api_client.call_api(
-            '/projects/{project_id}/screenshots/{screenshot_id}/markers', 'DELETE',
+            '/projects/{project_id}/screenshots/{screenshot_id}/markers/{id}', 'DELETE',
             path_params,
             query_params,
             header_params,
@@ -451,18 +460,19 @@ class ScreenshotMarkersApi(object):
             _request_timeout=local_var_params.get('_request_timeout'),
             collection_formats=collection_formats)
 
-    def screenshot_marker_update(self, project_id, screenshot_id, screenshot_marker_update_parameters, **kwargs):  # noqa: E501
+    def screenshot_marker_update(self, project_id, screenshot_id, id, screenshot_marker_update_parameters, **kwargs):  # noqa: E501
         """Update a screenshot marker  # noqa: E501
 
         Update an existing screenshot marker.  # noqa: E501
         This method makes a synchronous HTTP request by default. To make an
         asynchronous HTTP request, please pass async_req=True
-        >>> thread = api.screenshot_marker_update(project_id, screenshot_id, screenshot_marker_update_parameters, async_req=True)
+        >>> thread = api.screenshot_marker_update(project_id, screenshot_id, id, screenshot_marker_update_parameters, async_req=True)
         >>> result = thread.get()
 
         :param async_req bool: execute request asynchronously
         :param str project_id: Project ID (required)
         :param str screenshot_id: Screenshot ID (required)
+        :param str id: ID (required)
         :param ScreenshotMarkerUpdateParameters screenshot_marker_update_parameters: (required)
         :param str x_phrase_app_otp: Two-Factor-Authentication token (optional)
         :param _preload_content: if False, the urllib3.HTTPResponse object will
@@ -477,20 +487,21 @@ class ScreenshotMarkersApi(object):
                  returns the request thread.
         """
         kwargs['_return_http_data_only'] = True
-        return self.screenshot_marker_update_with_http_info(project_id, screenshot_id, screenshot_marker_update_parameters, **kwargs)  # noqa: E501
+        return self.screenshot_marker_update_with_http_info(project_id, screenshot_id, id, screenshot_marker_update_parameters, **kwargs)  # noqa: E501
 
-    def screenshot_marker_update_with_http_info(self, project_id, screenshot_id, screenshot_marker_update_parameters, **kwargs):  # noqa: E501
+    def screenshot_marker_update_with_http_info(self, project_id, screenshot_id, id, screenshot_marker_update_parameters, **kwargs):  # noqa: E501
         """Update a screenshot marker  # noqa: E501
 
         Update an existing screenshot marker.  # noqa: E501
         This method makes a synchronous HTTP request by default. To make an
         asynchronous HTTP request, please pass async_req=True
-        >>> thread = api.screenshot_marker_update_with_http_info(project_id, screenshot_id, screenshot_marker_update_parameters, async_req=True)
+        >>> thread = api.screenshot_marker_update_with_http_info(project_id, screenshot_id, id, screenshot_marker_update_parameters, async_req=True)
         >>> result = thread.get()
 
         :param async_req bool: execute request asynchronously
         :param str project_id: Project ID (required)
         :param str screenshot_id: Screenshot ID (required)
+        :param str id: ID (required)
         :param ScreenshotMarkerUpdateParameters screenshot_marker_update_parameters: (required)
         :param str x_phrase_app_otp: Two-Factor-Authentication token (optional)
         :param _return_http_data_only: response data without head status code
@@ -512,6 +523,7 @@ class ScreenshotMarkersApi(object):
         all_params = [
             'project_id',
             'screenshot_id',
+            'id',
             'screenshot_marker_update_parameters',
             'x_phrase_app_otp'
         ]
@@ -540,6 +552,10 @@ class ScreenshotMarkersApi(object):
         if self.api_client.client_side_validation and ('screenshot_id' not in local_var_params or  # noqa: E501
                                                         local_var_params['screenshot_id'] is None):  # noqa: E501
             raise ApiValueError("Missing the required parameter `screenshot_id` when calling `screenshot_marker_update`")  # noqa: E501
+        # verify the required parameter 'id' is set
+        if self.api_client.client_side_validation and ('id' not in local_var_params or  # noqa: E501
+                                                        local_var_params['id'] is None):  # noqa: E501
+            raise ApiValueError("Missing the required parameter `id` when calling `screenshot_marker_update`")  # noqa: E501
         # verify the required parameter 'screenshot_marker_update_parameters' is set
         if self.api_client.client_side_validation and ('screenshot_marker_update_parameters' not in local_var_params or  # noqa: E501
                                                         local_var_params['screenshot_marker_update_parameters'] is None):  # noqa: E501
@@ -552,6 +568,8 @@ class ScreenshotMarkersApi(object):
             path_params['project_id'] = local_var_params['project_id']  # noqa: E501
         if 'screenshot_id' in local_var_params:
             path_params['screenshot_id'] = local_var_params['screenshot_id']  # noqa: E501
+        if 'id' in local_var_params:
+            path_params['id'] = local_var_params['id']  # noqa: E501
 
         query_params = []
 
@@ -577,7 +595,7 @@ class ScreenshotMarkersApi(object):
         auth_settings = ['Basic', 'Token']  # noqa: E501
 
         return self.api_client.call_api(
-            '/projects/{project_id}/screenshots/{screenshot_id}/markers', 'PATCH',
+            '/projects/{project_id}/screenshots/{screenshot_id}/markers/{id}', 'PATCH',
             path_params,
             query_params,
             header_params,

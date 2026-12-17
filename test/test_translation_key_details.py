@@ -43,6 +43,7 @@ class TestTranslationKeyDetails(unittest.TestCase):
                 name_hash = '', 
                 plural = True, 
                 use_ordinal_rules = True, 
+                max_characters_allowed = 56, 
                 tags = [
                     ''
                     ], 
@@ -52,7 +53,6 @@ class TestTranslationKeyDetails(unittest.TestCase):
                 linked_key = {"role":"parent","parent":null,"children_count":3}, 
                 name_plural = '', 
                 comments_count = 56, 
-                max_characters_allowed = 56, 
                 screenshot_url = '', 
                 unformatted = True, 
                 xml_space_preserve = True, 

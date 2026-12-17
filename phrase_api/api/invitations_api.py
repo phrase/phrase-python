@@ -554,7 +554,7 @@ class InvitationsApi(object):
     def invitation_update(self, account_id, id, invitation_update_parameters, **kwargs):  # noqa: E501
         """Update an invitation  # noqa: E501
 
-        Update an existing invitation (must not be accepted yet). The `email` cannot be updated. Developers and translators need `project_ids` and `locale_ids` assigned to access them. Access token scope must include `team.manage`.  # noqa: E501
+        Update an existing invitation (must not be accepted yet). The `email` cannot be updated. Developers and translators need `project_ids` and `locale_ids` assigned to access them. Access token scope must include `team.manage`.  When `team_ids`, `space_ids` or `project_ids` are sent, the caller must be allowed to manage every team, space or project that is added to or removed from the invitation. Items that stay unchanged are not checked. If the caller may not manage one of them, the request returns `422` with an error on that field (`team_ids`, `space_ids` or `project_ids`).   # noqa: E501
         This method makes a synchronous HTTP request by default. To make an
         asynchronous HTTP request, please pass async_req=True
         >>> thread = api.invitation_update(account_id, id, invitation_update_parameters, async_req=True)
@@ -582,7 +582,7 @@ class InvitationsApi(object):
     def invitation_update_with_http_info(self, account_id, id, invitation_update_parameters, **kwargs):  # noqa: E501
         """Update an invitation  # noqa: E501
 
-        Update an existing invitation (must not be accepted yet). The `email` cannot be updated. Developers and translators need `project_ids` and `locale_ids` assigned to access them. Access token scope must include `team.manage`.  # noqa: E501
+        Update an existing invitation (must not be accepted yet). The `email` cannot be updated. Developers and translators need `project_ids` and `locale_ids` assigned to access them. Access token scope must include `team.manage`.  When `team_ids`, `space_ids` or `project_ids` are sent, the caller must be allowed to manage every team, space or project that is added to or removed from the invitation. Items that stay unchanged are not checked. If the caller may not manage one of them, the request returns `422` with an error on that field (`team_ids`, `space_ids` or `project_ids`).   # noqa: E501
         This method makes a synchronous HTTP request by default. To make an
         asynchronous HTTP request, please pass async_req=True
         >>> thread = api.invitation_update_with_http_info(account_id, id, invitation_update_parameters, async_req=True)

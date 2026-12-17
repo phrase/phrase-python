@@ -40,7 +40,8 @@ class AutomationEvent(object):
         'jobs_created': 'int',
         'job_ids': 'List[str]',
         'project': 'AutomationEventProject',
-        'details': 'str'
+        'details': 'str',
+        'skip_reason': 'str'
     }
 
     attribute_map = {
@@ -52,10 +53,11 @@ class AutomationEvent(object):
         'jobs_created': 'jobs_created',
         'job_ids': 'job_ids',
         'project': 'project',
-        'details': 'details'
+        'details': 'details',
+        'skip_reason': 'skip_reason'
     }
 
-    def __init__(self, id=None, automation_id=None, state=None, triggered_by=None, created_at=None, jobs_created=None, job_ids=None, project=None, details=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, id=None, automation_id=None, state=None, triggered_by=None, created_at=None, jobs_created=None, job_ids=None, project=None, details=None, skip_reason=None, local_vars_configuration=None):  # noqa: E501
         """AutomationEvent - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -70,6 +72,7 @@ class AutomationEvent(object):
         self._job_ids = None
         self._project = None
         self._details = None
+        self._skip_reason = None
         self.discriminator = None
 
         if id is not None:
@@ -89,6 +92,7 @@ class AutomationEvent(object):
         if project is not None:
             self.project = project
         self.details = details
+        self.skip_reason = skip_reason
 
     @property
     def id(self):
@@ -306,6 +310,35 @@ class AutomationEvent(object):
         """
 
         self._details = details
+
+    @property
+    def skip_reason(self):
+        """Gets the skip_reason of this AutomationEvent.  # noqa: E501
+
+        Why a successful run created no job on purpose; null otherwise.  # noqa: E501
+
+        :return: The skip_reason of this AutomationEvent.  # noqa: E501
+        :rtype: str
+        """
+        return self._skip_reason
+
+    @skip_reason.setter
+    def skip_reason(self, skip_reason):
+        """Sets the skip_reason of this AutomationEvent.
+
+        Why a successful run created no job on purpose; null otherwise.  # noqa: E501
+
+        :param skip_reason: The skip_reason of this AutomationEvent.  # noqa: E501
+        :type: str
+        """
+        allowed_values = [None,"below_minimum_key_count"]  # noqa: E501
+        if self.local_vars_configuration.client_side_validation and skip_reason not in allowed_values:  # noqa: E501
+            raise ValueError(
+                "Invalid value for `skip_reason` ({0}), must be one of {1}"  # noqa: E501
+                .format(skip_reason, allowed_values)
+            )
+
+        self._skip_reason = skip_reason
 
     def to_dict(self):
         """Returns the model properties as a dict"""

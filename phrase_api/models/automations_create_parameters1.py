@@ -39,6 +39,7 @@ class AutomationsCreateParameters1(object):
         'status_filters': 'List[str]',
         'tags': 'List[str]',
         'cron_schedule': 'str',
+        'minimum_key_count': 'int',
         'time_zone': 'str',
         'job_owner_id': 'str',
         'include_only_updated_locales': 'bool',
@@ -53,13 +54,14 @@ class AutomationsCreateParameters1(object):
         'status_filters': 'status_filters',
         'tags': 'tags',
         'cron_schedule': 'cron_schedule',
+        'minimum_key_count': 'minimum_key_count',
         'time_zone': 'time_zone',
         'job_owner_id': 'job_owner_id',
         'include_only_updated_locales': 'include_only_updated_locales',
         'include_branches': 'include_branches'
     }
 
-    def __init__(self, name=None, trigger=None, project_ids=None, job_template_id=None, status_filters=None, tags=None, cron_schedule=None, time_zone=None, job_owner_id=None, include_only_updated_locales=None, include_branches=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, name=None, trigger=None, project_ids=None, job_template_id=None, status_filters=None, tags=None, cron_schedule=None, minimum_key_count=None, time_zone=None, job_owner_id=None, include_only_updated_locales=None, include_branches=None, local_vars_configuration=None):  # noqa: E501
         """AutomationsCreateParameters1 - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -72,22 +74,29 @@ class AutomationsCreateParameters1(object):
         self._status_filters = None
         self._tags = None
         self._cron_schedule = None
+        self._minimum_key_count = None
         self._time_zone = None
         self._job_owner_id = None
         self._include_only_updated_locales = None
         self._include_branches = None
         self.discriminator = None
 
-        self.name = name
-        self.trigger = trigger
-        self.project_ids = project_ids
+        if name is not None:
+            self.name = name
+        if trigger is not None:
+            self.trigger = trigger
+        if project_ids is not None:
+            self.project_ids = project_ids
         if job_template_id is not None:
             self.job_template_id = job_template_id
-        self.status_filters = status_filters
+        if status_filters is not None:
+            self.status_filters = status_filters
         if tags is not None:
             self.tags = tags
         if cron_schedule is not None:
             self.cron_schedule = cron_schedule
+        if minimum_key_count is not None:
+            self.minimum_key_count = minimum_key_count
         if time_zone is not None:
             self.time_zone = time_zone
         if job_owner_id is not None:
@@ -117,8 +126,6 @@ class AutomationsCreateParameters1(object):
         :param name: The name of this AutomationsCreateParameters1.  # noqa: E501
         :type: str
         """
-        if self.local_vars_configuration.client_side_validation and name is None:  # noqa: E501
-            raise ValueError("Invalid value for `name`, must not be `None`")  # noqa: E501
 
         self._name = name
 
@@ -140,9 +147,7 @@ class AutomationsCreateParameters1(object):
         :param trigger: The trigger of this AutomationsCreateParameters1.  # noqa: E501
         :type: str
         """
-        if self.local_vars_configuration.client_side_validation and trigger is None:  # noqa: E501
-            raise ValueError("Invalid value for `trigger`, must not be `None`")  # noqa: E501
-        allowed_values = ["schedule", "upload"]  # noqa: E501
+        allowed_values = ["schedule", "upload", "upload_batch"]  # noqa: E501
         if self.local_vars_configuration.client_side_validation and trigger not in allowed_values:  # noqa: E501
             raise ValueError(
                 "Invalid value for `trigger` ({0}), must be one of {1}"  # noqa: E501
@@ -171,8 +176,6 @@ class AutomationsCreateParameters1(object):
         :param project_ids: The project_ids of this AutomationsCreateParameters1.  # noqa: E501
         :type: List[str]
         """
-        if self.local_vars_configuration.client_side_validation and project_ids is None:  # noqa: E501
-            raise ValueError("Invalid value for `project_ids`, must not be `None`")  # noqa: E501
 
         self._project_ids = project_ids
 
@@ -219,8 +222,6 @@ class AutomationsCreateParameters1(object):
         :param status_filters: The status_filters of this AutomationsCreateParameters1.  # noqa: E501
         :type: List[str]
         """
-        if self.local_vars_configuration.client_side_validation and status_filters is None:  # noqa: E501
-            raise ValueError("Invalid value for `status_filters`, must not be `None`")  # noqa: E501
         allowed_values = ["unverified", "untranslated", "ready_for_review"]  # noqa: E501
         if (self.local_vars_configuration.client_side_validation and
                 not set(status_filters).issubset(set(allowed_values))):  # noqa: E501
@@ -277,6 +278,35 @@ class AutomationsCreateParameters1(object):
         """
 
         self._cron_schedule = cron_schedule
+
+    @property
+    def minimum_key_count(self):
+        """Gets the minimum_key_count of this AutomationsCreateParameters1.  # noqa: E501
+
+        Only for `schedule` automations. A scheduled run that would add fewer keys than this to a job is skipped; its event has `skip_reason: below_minimum_key_count`. Between 1 and 500000. Defaults to 1.   # noqa: E501
+
+        :return: The minimum_key_count of this AutomationsCreateParameters1.  # noqa: E501
+        :rtype: int
+        """
+        return self._minimum_key_count
+
+    @minimum_key_count.setter
+    def minimum_key_count(self, minimum_key_count):
+        """Sets the minimum_key_count of this AutomationsCreateParameters1.
+
+        Only for `schedule` automations. A scheduled run that would add fewer keys than this to a job is skipped; its event has `skip_reason: below_minimum_key_count`. Between 1 and 500000. Defaults to 1.   # noqa: E501
+
+        :param minimum_key_count: The minimum_key_count of this AutomationsCreateParameters1.  # noqa: E501
+        :type: int
+        """
+        if (self.local_vars_configuration.client_side_validation and
+                minimum_key_count is not None and minimum_key_count > 500000):  # noqa: E501
+            raise ValueError("Invalid value for `minimum_key_count`, must be a value less than or equal to `500000`")  # noqa: E501
+        if (self.local_vars_configuration.client_side_validation and
+                minimum_key_count is not None and minimum_key_count < 1):  # noqa: E501
+            raise ValueError("Invalid value for `minimum_key_count`, must be a value greater than or equal to `1`")  # noqa: E501
+
+        self._minimum_key_count = minimum_key_count
 
     @property
     def time_zone(self):

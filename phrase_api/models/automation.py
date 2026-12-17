@@ -46,7 +46,7 @@ class Automation(object):
         'tags': 'List[str]',
         'cron_schedule': 'str',
         'time_zone': 'str',
-        'account': 'Account',
+        'minimum_key_count': 'int',
         'created_at': 'datetime',
         'updated_at': 'datetime'
     }
@@ -66,12 +66,12 @@ class Automation(object):
         'tags': 'tags',
         'cron_schedule': 'cron_schedule',
         'time_zone': 'time_zone',
-        'account': 'account',
+        'minimum_key_count': 'minimum_key_count',
         'created_at': 'created_at',
         'updated_at': 'updated_at'
     }
 
-    def __init__(self, id=None, name=None, status=None, trigger=None, status_filters=None, project_id=None, project_ids=None, job_template_id=None, job_owner_id=None, include_only_updated_locales=None, include_branches=None, tags=None, cron_schedule=None, time_zone=None, account=None, created_at=None, updated_at=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, id=None, name=None, status=None, trigger=None, status_filters=None, project_id=None, project_ids=None, job_template_id=None, job_owner_id=None, include_only_updated_locales=None, include_branches=None, tags=None, cron_schedule=None, time_zone=None, minimum_key_count=None, created_at=None, updated_at=None, local_vars_configuration=None):  # noqa: E501
         """Automation - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -91,7 +91,7 @@ class Automation(object):
         self._tags = None
         self._cron_schedule = None
         self._time_zone = None
-        self._account = None
+        self._minimum_key_count = None
         self._created_at = None
         self._updated_at = None
         self.discriminator = None
@@ -123,8 +123,7 @@ class Automation(object):
             self.cron_schedule = cron_schedule
         if time_zone is not None:
             self.time_zone = time_zone
-        if account is not None:
-            self.account = account
+        self.minimum_key_count = minimum_key_count
         if created_at is not None:
             self.created_at = created_at
         if updated_at is not None:
@@ -217,7 +216,7 @@ class Automation(object):
         :param trigger: The trigger of this Automation.  # noqa: E501
         :type: str
         """
-        allowed_values = ["schedule", "upload"]  # noqa: E501
+        allowed_values = ["schedule", "upload", "upload_batch"]  # noqa: E501
         if self.local_vars_configuration.client_side_validation and trigger not in allowed_values:  # noqa: E501
             raise ValueError(
                 "Invalid value for `trigger` ({0}), must be one of {1}"  # noqa: E501
@@ -455,25 +454,27 @@ class Automation(object):
         self._time_zone = time_zone
 
     @property
-    def account(self):
-        """Gets the account of this Automation.  # noqa: E501
+    def minimum_key_count(self):
+        """Gets the minimum_key_count of this Automation.  # noqa: E501
 
+        Minimum number of keys a scheduled run needs to create a job. Only set for `schedule` automations.  # noqa: E501
 
-        :return: The account of this Automation.  # noqa: E501
-        :rtype: Account
+        :return: The minimum_key_count of this Automation.  # noqa: E501
+        :rtype: int
         """
-        return self._account
+        return self._minimum_key_count
 
-    @account.setter
-    def account(self, account):
-        """Sets the account of this Automation.
+    @minimum_key_count.setter
+    def minimum_key_count(self, minimum_key_count):
+        """Sets the minimum_key_count of this Automation.
 
+        Minimum number of keys a scheduled run needs to create a job. Only set for `schedule` automations.  # noqa: E501
 
-        :param account: The account of this Automation.  # noqa: E501
-        :type: Account
+        :param minimum_key_count: The minimum_key_count of this Automation.  # noqa: E501
+        :type: int
         """
 
-        self._account = account
+        self._minimum_key_count = minimum_key_count
 
     @property
     def created_at(self):

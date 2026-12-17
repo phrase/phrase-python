@@ -46,6 +46,7 @@ class TestAutomationsCreateParameters(unittest.TestCase):
                     ], 
                 tags = ["myTag"], 
                 cron_schedule = '00 13 * * 1,2', 
+                minimum_key_count = 10, 
                 time_zone = 'GMT', 
                 job_owner_id = 'abcd1234abcd1234abcd1234abcd1234', 
                 include_only_updated_locales = False, 

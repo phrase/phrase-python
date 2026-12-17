@@ -49,7 +49,8 @@ class TestAutomationEvent(unittest.TestCase):
                 project = phrase_api.models.automation_event_project.automation_event_project(
                     id = '', 
                     name = '', ), 
-                details = ''
+                details = '', 
+                skip_reason = 'below_minimum_key_count'
             )
         else :
             return AutomationEvent(

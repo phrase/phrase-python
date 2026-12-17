@@ -5,7 +5,7 @@ All URIs are relative to *https://api.phrase.com/v2*
 Method | HTTP request | Description
 ------------- | ------------- | -------------
 [**account_automation_events_list**](AutomationEventsApi.md#account_automation_events_list) | **GET** /accounts/{account_id}/automation_events | List automation events for an account
-[**automation_events_list**](AutomationEventsApi.md#automation_events_list) | **GET** /accounts/{account_id}/automations/{automation_id}/events | List events for an automation
+[**automation_events_list**](AutomationEventsApi.md#automation_events_list) | **GET** /accounts/{account_id}/automations/{id}/events | List events for an automation
 
 
 # **account_automation_events_list**
@@ -35,7 +35,7 @@ with phrase_api.ApiClient(configuration) as api_client:
     account_id = 'account_id_example' # str | Account ID (required)
     x_phrase_app_otp = 'x_phrase_app_otp_example' # str | Two-Factor-Authentication token (optional)
     page = 1 # int | Page number
-    per_page = 25 # int | Limit on the number of objects to be returned, between 1 and 100. 25 by default
+    per_page = 10 # int | Limit on the number of objects to be returned, between 1 and 100. 10 by default
     automation_id = 'automation_id_example' # str | Filter events to a single automation by its ID.
     state = 'state_example' # str | Filter events by outcome state. Unrecognized values are ignored.
     triggered_by = 'triggered_by_example' # str | Filter events by what triggered the automation run. Unrecognized values are ignored.
@@ -60,7 +60,7 @@ Name | Type | Description  | Notes
  **account_id** | **str**| Account ID | 
  **x_phrase_app_otp** | **str**| Two-Factor-Authentication token (optional) | [optional] 
  **page** | **int**| Page number | [optional] 
- **per_page** | **int**| Limit on the number of objects to be returned, between 1 and 100. 25 by default | [optional] 
+ **per_page** | **int**| Limit on the number of objects to be returned, between 1 and 100. 10 by default | [optional] 
  **automation_id** | **str**| Filter events to a single automation by its ID. | [optional] 
  **state** | **str**| Filter events by outcome state. Unrecognized values are ignored. | [optional] 
  **triggered_by** | **str**| Filter events by what triggered the automation run. Unrecognized values are ignored. | [optional] 
@@ -121,7 +121,7 @@ with phrase_api.ApiClient(configuration) as api_client:
     id = 'id_example' # str | ID (required)
     x_phrase_app_otp = 'x_phrase_app_otp_example' # str | Two-Factor-Authentication token (optional)
     page = 1 # int | Page number
-    per_page = 25 # int | Limit on the number of objects to be returned, between 1 and 100. 25 by default
+    per_page = 10 # int | Limit on the number of objects to be returned, between 1 and 100. 10 by default
     state = 'state_example' # str | Filter events by outcome state. Unrecognized values are ignored.
     triggered_by = 'triggered_by_example' # str | Filter events by what triggered the automation run. Unrecognized values are ignored.
     project_id = 'project_id_example' # str | Filter events by project ID. Accepts a single ID or a comma-separated list of IDs.
@@ -146,7 +146,7 @@ Name | Type | Description  | Notes
  **id** | **str**| ID | 
  **x_phrase_app_otp** | **str**| Two-Factor-Authentication token (optional) | [optional] 
  **page** | **int**| Page number | [optional] 
- **per_page** | **int**| Limit on the number of objects to be returned, between 1 and 100. 25 by default | [optional] 
+ **per_page** | **int**| Limit on the number of objects to be returned, between 1 and 100. 10 by default | [optional] 
  **state** | **str**| Filter events by outcome state. Unrecognized values are ignored. | [optional] 
  **triggered_by** | **str**| Filter events by what triggered the automation run. Unrecognized values are ignored. | [optional] 
  **project_id** | **str**| Filter events by project ID. Accepts a single ID or a comma-separated list of IDs. | [optional] 

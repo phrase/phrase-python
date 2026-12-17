@@ -48,7 +48,7 @@ class AutomationEventsApi(object):
         :param str account_id: Account ID (required)
         :param str x_phrase_app_otp: Two-Factor-Authentication token (optional)
         :param int page: Page number
-        :param int per_page: Limit on the number of objects to be returned, between 1 and 100. 25 by default
+        :param int per_page: Limit on the number of objects to be returned, between 1 and 100. 10 by default
         :param str automation_id: Filter events to a single automation by its ID.
         :param str state: Filter events by outcome state. Unrecognized values are ignored.
         :param str triggered_by: Filter events by what triggered the automation run. Unrecognized values are ignored.
@@ -83,7 +83,7 @@ class AutomationEventsApi(object):
         :param str account_id: Account ID (required)
         :param str x_phrase_app_otp: Two-Factor-Authentication token (optional)
         :param int page: Page number
-        :param int per_page: Limit on the number of objects to be returned, between 1 and 100. 25 by default
+        :param int per_page: Limit on the number of objects to be returned, between 1 and 100. 10 by default
         :param str automation_id: Filter events to a single automation by its ID.
         :param str state: Filter events by outcome state. Unrecognized values are ignored.
         :param str triggered_by: Filter events by what triggered the automation run. Unrecognized values are ignored.
@@ -214,7 +214,7 @@ class AutomationEventsApi(object):
         :param str id: ID (required)
         :param str x_phrase_app_otp: Two-Factor-Authentication token (optional)
         :param int page: Page number
-        :param int per_page: Limit on the number of objects to be returned, between 1 and 100. 25 by default
+        :param int per_page: Limit on the number of objects to be returned, between 1 and 100. 10 by default
         :param str state: Filter events by outcome state. Unrecognized values are ignored.
         :param str triggered_by: Filter events by what triggered the automation run. Unrecognized values are ignored.
         :param str project_id: Filter events by project ID. Accepts a single ID or a comma-separated list of IDs.
@@ -249,7 +249,7 @@ class AutomationEventsApi(object):
         :param str id: ID (required)
         :param str x_phrase_app_otp: Two-Factor-Authentication token (optional)
         :param int page: Page number
-        :param int per_page: Limit on the number of objects to be returned, between 1 and 100. 25 by default
+        :param int per_page: Limit on the number of objects to be returned, between 1 and 100. 10 by default
         :param str state: Filter events by outcome state. Unrecognized values are ignored.
         :param str triggered_by: Filter events by what triggered the automation run. Unrecognized values are ignored.
         :param str project_id: Filter events by project ID. Accepts a single ID or a comma-separated list of IDs.
@@ -354,7 +354,7 @@ class AutomationEventsApi(object):
         auth_settings = ['Basic', 'Token']  # noqa: E501
 
         return self.api_client.call_api(
-            '/accounts/{account_id}/automations/{automation_id}/events', 'GET',
+            '/accounts/{account_id}/automations/{id}/events', 'GET',
             path_params,
             query_params,
             header_params,

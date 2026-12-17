@@ -39,6 +39,7 @@ class AutomationsCreateParameters(object):
         'status_filters': 'List[str]',
         'tags': 'List[str]',
         'cron_schedule': 'str',
+        'minimum_key_count': 'int',
         'time_zone': 'str',
         'job_owner_id': 'str',
         'include_only_updated_locales': 'bool',
@@ -53,13 +54,14 @@ class AutomationsCreateParameters(object):
         'status_filters': 'status_filters',
         'tags': 'tags',
         'cron_schedule': 'cron_schedule',
+        'minimum_key_count': 'minimum_key_count',
         'time_zone': 'time_zone',
         'job_owner_id': 'job_owner_id',
         'include_only_updated_locales': 'include_only_updated_locales',
         'include_branches': 'include_branches'
     }
 
-    def __init__(self, name=None, trigger=None, project_ids=None, job_template_id=None, status_filters=None, tags=None, cron_schedule=None, time_zone=None, job_owner_id=None, include_only_updated_locales=None, include_branches=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, name=None, trigger=None, project_ids=None, job_template_id=None, status_filters=None, tags=None, cron_schedule=None, minimum_key_count=None, time_zone=None, job_owner_id=None, include_only_updated_locales=None, include_branches=None, local_vars_configuration=None):  # noqa: E501
         """AutomationsCreateParameters - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -72,6 +74,7 @@ class AutomationsCreateParameters(object):
         self._status_filters = None
         self._tags = None
         self._cron_schedule = None
+        self._minimum_key_count = None
         self._time_zone = None
         self._job_owner_id = None
         self._include_only_updated_locales = None
@@ -88,6 +91,8 @@ class AutomationsCreateParameters(object):
             self.tags = tags
         if cron_schedule is not None:
             self.cron_schedule = cron_schedule
+        if minimum_key_count is not None:
+            self.minimum_key_count = minimum_key_count
         if time_zone is not None:
             self.time_zone = time_zone
         if job_owner_id is not None:
@@ -142,7 +147,7 @@ class AutomationsCreateParameters(object):
         """
         if self.local_vars_configuration.client_side_validation and trigger is None:  # noqa: E501
             raise ValueError("Invalid value for `trigger`, must not be `None`")  # noqa: E501
-        allowed_values = ["schedule", "upload"]  # noqa: E501
+        allowed_values = ["schedule", "upload", "upload_batch"]  # noqa: E501
         if self.local_vars_configuration.client_side_validation and trigger not in allowed_values:  # noqa: E501
             raise ValueError(
                 "Invalid value for `trigger` ({0}), must be one of {1}"  # noqa: E501
@@ -277,6 +282,35 @@ class AutomationsCreateParameters(object):
         """
 
         self._cron_schedule = cron_schedule
+
+    @property
+    def minimum_key_count(self):
+        """Gets the minimum_key_count of this AutomationsCreateParameters.  # noqa: E501
+
+        Only for `schedule` automations. A scheduled run that would add fewer keys than this to a job is skipped; its event has `skip_reason: below_minimum_key_count`. Between 1 and 500000. Defaults to 1.   # noqa: E501
+
+        :return: The minimum_key_count of this AutomationsCreateParameters.  # noqa: E501
+        :rtype: int
+        """
+        return self._minimum_key_count
+
+    @minimum_key_count.setter
+    def minimum_key_count(self, minimum_key_count):
+        """Sets the minimum_key_count of this AutomationsCreateParameters.
+
+        Only for `schedule` automations. A scheduled run that would add fewer keys than this to a job is skipped; its event has `skip_reason: below_minimum_key_count`. Between 1 and 500000. Defaults to 1.   # noqa: E501
+
+        :param minimum_key_count: The minimum_key_count of this AutomationsCreateParameters.  # noqa: E501
+        :type: int
+        """
+        if (self.local_vars_configuration.client_side_validation and
+                minimum_key_count is not None and minimum_key_count > 500000):  # noqa: E501
+            raise ValueError("Invalid value for `minimum_key_count`, must be a value less than or equal to `500000`")  # noqa: E501
+        if (self.local_vars_configuration.client_side_validation and
+                minimum_key_count is not None and minimum_key_count < 1):  # noqa: E501
+            raise ValueError("Invalid value for `minimum_key_count`, must be a value greater than or equal to `1`")  # noqa: E501
+
+        self._minimum_key_count = minimum_key_count
 
     @property
     def time_zone(self):

@@ -148,7 +148,7 @@ class AutomationsApi(object):
         auth_settings = ['Basic', 'Token']  # noqa: E501
 
         return self.api_client.call_api(
-            '/accounts/{account_id}/automations/{automation_id}/activate', 'POST',
+            '/accounts/{account_id}/automations/{id}/activate', 'POST',
             path_params,
             query_params,
             header_params,
@@ -408,7 +408,7 @@ class AutomationsApi(object):
         auth_settings = ['Basic', 'Token']  # noqa: E501
 
         return self.api_client.call_api(
-            '/accounts/{account_id}/automations/{automation_id}/deactivate', 'POST',
+            '/accounts/{account_id}/automations/{id}/deactivate', 'POST',
             path_params,
             query_params,
             header_params,
@@ -532,7 +532,7 @@ class AutomationsApi(object):
         auth_settings = ['Basic', 'Token']  # noqa: E501
 
         return self.api_client.call_api(
-            '/accounts/{account_id}/automations/{automation_id}', 'DELETE',
+            '/accounts/{account_id}/automations/{id}', 'DELETE',
             path_params,
             query_params,
             header_params,
@@ -660,7 +660,7 @@ class AutomationsApi(object):
         auth_settings = ['Basic', 'Token']  # noqa: E501
 
         return self.api_client.call_api(
-            '/accounts/{account_id}/automations/{automation_id}', 'GET',
+            '/accounts/{account_id}/automations/{id}', 'GET',
             path_params,
             query_params,
             header_params,
@@ -788,7 +788,7 @@ class AutomationsApi(object):
         auth_settings = ['Basic', 'Token']  # noqa: E501
 
         return self.api_client.call_api(
-            '/accounts/{account_id}/automations/{automation_id}/trigger', 'POST',
+            '/accounts/{account_id}/automations/{id}/trigger', 'POST',
             path_params,
             query_params,
             header_params,
@@ -929,7 +929,7 @@ class AutomationsApi(object):
         auth_settings = ['Basic', 'Token']  # noqa: E501
 
         return self.api_client.call_api(
-            '/accounts/{account_id}/automations/{automation_id}', 'PATCH',
+            '/accounts/{account_id}/automations/{id}', 'PATCH',
             path_params,
             query_params,
             header_params,
@@ -957,7 +957,7 @@ class AutomationsApi(object):
         :param str account_id: Account ID (required)
         :param str x_phrase_app_otp: Two-Factor-Authentication token (optional)
         :param int page: Page number
-        :param int per_page: Limit on the number of objects to be returned, between 1 and 100. 25 by default
+        :param int per_page: Limit on the number of objects to be returned, between 1 and 100. 10 by default
         :param _preload_content: if False, the urllib3.HTTPResponse object will
                                  be returned without reading/decoding response
                                  data. Default is True.
@@ -985,7 +985,7 @@ class AutomationsApi(object):
         :param str account_id: Account ID (required)
         :param str x_phrase_app_otp: Two-Factor-Authentication token (optional)
         :param int page: Page number
-        :param int per_page: Limit on the number of objects to be returned, between 1 and 100. 25 by default
+        :param int per_page: Limit on the number of objects to be returned, between 1 and 100. 10 by default
         :param _return_http_data_only: response data without head status code
                                        and headers
         :param _preload_content: if False, the urllib3.HTTPResponse object will

@@ -40,7 +40,7 @@ class TestScreenshotUpdateParameters(unittest.TestCase):
                 branch = 'my-feature-branch', 
                 name = 'home_screen', 
                 description = 'Main landing page hero section', 
-                filename = '[B@247b949c'
+                filename = '[B@15990a52'
             )
         else :
             return ScreenshotUpdateParameters(

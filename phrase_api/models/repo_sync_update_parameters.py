@@ -35,6 +35,7 @@ class RepoSyncUpdateParameters(object):
         'name': 'str',
         'owner_id': 'str',
         'access_token': 'str',
+        'git_access_token': 'str',
         'export_triggers': 'List[str]',
         'export_schedule': 'RepoSyncUpdateParametersExportSchedule'
     }
@@ -43,11 +44,12 @@ class RepoSyncUpdateParameters(object):
         'name': 'name',
         'owner_id': 'owner_id',
         'access_token': 'access_token',
+        'git_access_token': 'git_access_token',
         'export_triggers': 'export_triggers',
         'export_schedule': 'export_schedule'
     }
 
-    def __init__(self, name=None, owner_id=None, access_token=None, export_triggers=None, export_schedule=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, name=None, owner_id=None, access_token=None, git_access_token=None, export_triggers=None, export_schedule=None, local_vars_configuration=None):  # noqa: E501
         """RepoSyncUpdateParameters - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -56,6 +58,7 @@ class RepoSyncUpdateParameters(object):
         self._name = None
         self._owner_id = None
         self._access_token = None
+        self._git_access_token = None
         self._export_triggers = None
         self._export_schedule = None
         self.discriminator = None
@@ -66,6 +69,8 @@ class RepoSyncUpdateParameters(object):
             self.owner_id = owner_id
         if access_token is not None:
             self.access_token = access_token
+        if git_access_token is not None:
+            self.git_access_token = git_access_token
         if export_triggers is not None:
             self.export_triggers = export_triggers
         if export_schedule is not None:
@@ -121,7 +126,7 @@ class RepoSyncUpdateParameters(object):
     def access_token(self):
         """Gets the access_token of this RepoSyncUpdateParameters.  # noqa: E501
 
-        Replaces the stored git provider access token. Only accepted for syncs that connect via a personal or self-hosted access token; returns `422` for syncs using other authentication methods. The new token must be able to access the same repository the sync is already configured for. When the request is authenticated via the `access_token` query or body parameter, this field is not applied and the stored token remains unchanged. Never returned in the response.   # noqa: E501
+        Replaces the stored git provider access token. Only accepted for syncs that connect via a personal or self-hosted access token; returns `422` for syncs using other authentication methods. The new token must be able to access the same repository the sync is already configured for. When the request is authenticated via the `access_token` query or body parameter, this field is not applied and the stored token remains unchanged. Never returned in the response. This parameter is deprecated. Please use `git_access_token` instead.   # noqa: E501
 
         :return: The access_token of this RepoSyncUpdateParameters.  # noqa: E501
         :rtype: str
@@ -132,13 +137,36 @@ class RepoSyncUpdateParameters(object):
     def access_token(self, access_token):
         """Sets the access_token of this RepoSyncUpdateParameters.
 
-        Replaces the stored git provider access token. Only accepted for syncs that connect via a personal or self-hosted access token; returns `422` for syncs using other authentication methods. The new token must be able to access the same repository the sync is already configured for. When the request is authenticated via the `access_token` query or body parameter, this field is not applied and the stored token remains unchanged. Never returned in the response.   # noqa: E501
+        Replaces the stored git provider access token. Only accepted for syncs that connect via a personal or self-hosted access token; returns `422` for syncs using other authentication methods. The new token must be able to access the same repository the sync is already configured for. When the request is authenticated via the `access_token` query or body parameter, this field is not applied and the stored token remains unchanged. Never returned in the response. This parameter is deprecated. Please use `git_access_token` instead.   # noqa: E501
 
         :param access_token: The access_token of this RepoSyncUpdateParameters.  # noqa: E501
         :type: str
         """
 
         self._access_token = access_token
+
+    @property
+    def git_access_token(self):
+        """Gets the git_access_token of this RepoSyncUpdateParameters.  # noqa: E501
+
+        Git access token for the repository. Always used as the git credential, regardless of how the request is authenticated. When both `access_token` and `git_access_token` are supplied, `git_access_token` takes precedence. Submitting a blank value returns a 422 error. Never returned in the response.   # noqa: E501
+
+        :return: The git_access_token of this RepoSyncUpdateParameters.  # noqa: E501
+        :rtype: str
+        """
+        return self._git_access_token
+
+    @git_access_token.setter
+    def git_access_token(self, git_access_token):
+        """Sets the git_access_token of this RepoSyncUpdateParameters.
+
+        Git access token for the repository. Always used as the git credential, regardless of how the request is authenticated. When both `access_token` and `git_access_token` are supplied, `git_access_token` takes precedence. Submitting a blank value returns a 422 error. Never returned in the response.   # noqa: E501
+
+        :param git_access_token: The git_access_token of this RepoSyncUpdateParameters.  # noqa: E501
+        :type: str
+        """
+
+        self._git_access_token = git_access_token
 
     @property
     def export_triggers(self):

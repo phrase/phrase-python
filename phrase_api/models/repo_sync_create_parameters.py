@@ -41,6 +41,7 @@ class RepoSyncCreateParameters(object):
         'pr_branch': 'str',
         'auto_import': 'bool',
         'access_token': 'str',
+        'git_access_token': 'str',
         'custom_api_endpoint': 'str',
         'owner_id': 'str',
         'export_triggers': 'List[str]',
@@ -57,13 +58,14 @@ class RepoSyncCreateParameters(object):
         'pr_branch': 'pr_branch',
         'auto_import': 'auto_import',
         'access_token': 'access_token',
+        'git_access_token': 'git_access_token',
         'custom_api_endpoint': 'custom_api_endpoint',
         'owner_id': 'owner_id',
         'export_triggers': 'export_triggers',
         'export_schedule': 'export_schedule'
     }
 
-    def __init__(self, project_id=None, name=None, git_provider='github', connection_type=None, repo_name=None, base_branch=None, pr_branch=None, auto_import=None, access_token=None, custom_api_endpoint=None, owner_id=None, export_triggers=None, export_schedule=None, local_vars_configuration=None):  # noqa: E501
+    def __init__(self, project_id=None, name=None, git_provider='github', connection_type=None, repo_name=None, base_branch=None, pr_branch=None, auto_import=None, access_token=None, git_access_token=None, custom_api_endpoint=None, owner_id=None, export_triggers=None, export_schedule=None, local_vars_configuration=None):  # noqa: E501
         """RepoSyncCreateParameters - a model defined in OpenAPI"""  # noqa: E501
         if local_vars_configuration is None:
             local_vars_configuration = Configuration()
@@ -78,6 +80,7 @@ class RepoSyncCreateParameters(object):
         self._pr_branch = None
         self._auto_import = None
         self._access_token = None
+        self._git_access_token = None
         self._custom_api_endpoint = None
         self._owner_id = None
         self._export_triggers = None
@@ -98,6 +101,8 @@ class RepoSyncCreateParameters(object):
             self.auto_import = auto_import
         if access_token is not None:
             self.access_token = access_token
+        if git_access_token is not None:
+            self.git_access_token = git_access_token
         if custom_api_endpoint is not None:
             self.custom_api_endpoint = custom_api_endpoint
         if owner_id is not None:
@@ -316,7 +321,7 @@ class RepoSyncCreateParameters(object):
     def access_token(self):
         """Gets the access_token of this RepoSyncCreateParameters.  # noqa: E501
 
-        Personal access token for the git provider. Required when `connection_type` is `token` or `self_hosted`; not used for `github_app`. Accepted only when the request is authenticated via an `Authorization: Bearer` header or HTTP Basic credentials. When the request is authenticated via the `access_token` query or body parameter, this field is not accepted and the request returns `422`.   # noqa: E501
+        Personal access token for the git provider. Required when `connection_type` is `token` or `self_hosted`; not used for `github_app`. Accepted only when the request is authenticated via an `Authorization: Bearer` header or HTTP Basic credentials. When the request is authenticated via the `access_token` query or body parameter, this field is not accepted and the request returns `422`. This parameter is deprecated. Please use `git_access_token` instead.   # noqa: E501
 
         :return: The access_token of this RepoSyncCreateParameters.  # noqa: E501
         :rtype: str
@@ -327,13 +332,36 @@ class RepoSyncCreateParameters(object):
     def access_token(self, access_token):
         """Sets the access_token of this RepoSyncCreateParameters.
 
-        Personal access token for the git provider. Required when `connection_type` is `token` or `self_hosted`; not used for `github_app`. Accepted only when the request is authenticated via an `Authorization: Bearer` header or HTTP Basic credentials. When the request is authenticated via the `access_token` query or body parameter, this field is not accepted and the request returns `422`.   # noqa: E501
+        Personal access token for the git provider. Required when `connection_type` is `token` or `self_hosted`; not used for `github_app`. Accepted only when the request is authenticated via an `Authorization: Bearer` header or HTTP Basic credentials. When the request is authenticated via the `access_token` query or body parameter, this field is not accepted and the request returns `422`. This parameter is deprecated. Please use `git_access_token` instead.   # noqa: E501
 
         :param access_token: The access_token of this RepoSyncCreateParameters.  # noqa: E501
         :type: str
         """
 
         self._access_token = access_token
+
+    @property
+    def git_access_token(self):
+        """Gets the git_access_token of this RepoSyncCreateParameters.  # noqa: E501
+
+        Git access token for the repository. Always used as the git credential, regardless of how the request is authenticated. When both `access_token` and `git_access_token` are supplied, `git_access_token` takes precedence.   # noqa: E501
+
+        :return: The git_access_token of this RepoSyncCreateParameters.  # noqa: E501
+        :rtype: str
+        """
+        return self._git_access_token
+
+    @git_access_token.setter
+    def git_access_token(self, git_access_token):
+        """Sets the git_access_token of this RepoSyncCreateParameters.
+
+        Git access token for the repository. Always used as the git credential, regardless of how the request is authenticated. When both `access_token` and `git_access_token` are supplied, `git_access_token` takes precedence.   # noqa: E501
+
+        :param git_access_token: The git_access_token of this RepoSyncCreateParameters.  # noqa: E501
+        :type: str
+        """
+
+        self._git_access_token = git_access_token
 
     @property
     def custom_api_endpoint(self):

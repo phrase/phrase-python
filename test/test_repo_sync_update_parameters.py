@@ -40,6 +40,7 @@ class TestRepoSyncUpdateParameters(unittest.TestCase):
                 name = '', 
                 owner_id = '', 
                 access_token = '', 
+                git_access_token = '', 
                 export_triggers = [
                     'schedule'
                     ], 

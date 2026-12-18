@@ -46,6 +46,7 @@ class TestRepoSyncCreateParameters(unittest.TestCase):
                 pr_branch = 'phrase-translations', 
                 auto_import = False, 
                 access_token = 'ghp_xxxxxxxxxxxxxxxxxxxx', 
+                git_access_token = 'ghp_xxxxxxxxxxxxxxxxxxxx', 
                 custom_api_endpoint = 'https://git.example.com/api/v4', 
                 owner_id = '', 
                 export_triggers = [

@@ -45,6 +45,7 @@ class TestGlossaryTermTranslation(unittest.TestCase):
             )
         else :
             return GlossaryTermTranslation(
+                id = '',
         )
         """
 

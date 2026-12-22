@@ -53,6 +53,7 @@ class TestOrganizationJobTemplateDetails(unittest.TestCase):
             )
         else :
             return OrganizationJobTemplateDetails(
+                id = '',
         )
         """
 

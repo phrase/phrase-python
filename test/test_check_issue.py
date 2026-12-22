@@ -49,6 +49,7 @@ class TestCheckIssue(unittest.TestCase):
             )
         else :
             return CheckIssue(
+                id = '',
         )
         """
 

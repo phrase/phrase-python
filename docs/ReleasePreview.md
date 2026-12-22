@@ -3,7 +3,7 @@
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** |  | [optional] 
+**id** | **str** |  | 
 **version** | **int** |  | [optional] 
 **app_min_version** | **str** |  | [optional] 
 **app_max_version** | **str** |  | [optional] 

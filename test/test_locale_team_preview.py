@@ -43,6 +43,7 @@ class TestLocaleTeamPreview(unittest.TestCase):
             )
         else :
             return LocaleTeamPreview(
+                id = '',
         )
         """
 

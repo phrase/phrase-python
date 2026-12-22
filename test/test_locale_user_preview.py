@@ -44,6 +44,7 @@ class TestLocaleUserPreview(unittest.TestCase):
             )
         else :
             return LocaleUserPreview(
+                id = '',
         )
         """
 

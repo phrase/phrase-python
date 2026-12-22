@@ -46,6 +46,7 @@ class TestCommentReaction(unittest.TestCase):
             )
         else :
             return CommentReaction(
+                id = '',
         )
         """
 

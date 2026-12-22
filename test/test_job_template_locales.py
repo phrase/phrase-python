@@ -58,6 +58,7 @@ class TestJobTemplateLocales(unittest.TestCase):
             )
         else :
             return JobTemplateLocales(
+                id = '',
         )
         """
 

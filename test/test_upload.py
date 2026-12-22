@@ -64,6 +64,7 @@ class TestUpload(unittest.TestCase):
             )
         else :
             return Upload(
+                id = '',
         )
         """
 

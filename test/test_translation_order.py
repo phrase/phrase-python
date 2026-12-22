@@ -60,6 +60,7 @@ class TestTranslationOrder(unittest.TestCase):
             )
         else :
             return TranslationOrder(
+                id = '',
         )
         """
 

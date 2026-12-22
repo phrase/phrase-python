@@ -3,7 +3,7 @@
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** |  | [optional] 
+**id** | **str** |  | 
 **content** | **str** |  | [optional] 
 **unverified** | **bool** |  | [optional] 
 **excluded** | **bool** |  | [optional] 

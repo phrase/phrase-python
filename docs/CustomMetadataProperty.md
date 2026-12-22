@@ -3,7 +3,7 @@
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** |  | [optional] 
+**id** | **str** |  | 
 **name** | **str** |  | [optional] 
 **description** | **str** |  | [optional] 
 **data_type** | [**CustomMetadataDataType**](CustomMetadataDataType.md) |  | [optional] 

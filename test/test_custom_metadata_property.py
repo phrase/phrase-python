@@ -53,6 +53,7 @@ class TestCustomMetadataProperty(unittest.TestCase):
             )
         else :
             return CustomMetadataProperty(
+                id = '',
         )
         """
 

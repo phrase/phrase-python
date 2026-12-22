@@ -44,6 +44,7 @@ class TestBlacklistedKey(unittest.TestCase):
             )
         else :
             return BlacklistedKey(
+                id = '',
         )
         """
 

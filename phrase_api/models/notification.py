@@ -84,8 +84,7 @@ class Notification(object):
         self._group = None
         self.discriminator = None
 
-        if id is not None:
-            self.id = id
+        self.id = id
         if event_name is not None:
             self.event_name = event_name
         if created_at is not None:
@@ -129,6 +128,8 @@ class Notification(object):
         :param id: The id of this Notification.  # noqa: E501
         :type: str
         """
+        if self.local_vars_configuration.client_side_validation and id is None:  # noqa: E501
+            raise ValueError("Invalid value for `id`, must not be `None`")  # noqa: E501
 
         self._id = id
 

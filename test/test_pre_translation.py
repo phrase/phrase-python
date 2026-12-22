@@ -47,6 +47,7 @@ class TestPreTranslation(unittest.TestCase):
             )
         else :
             return PreTranslation(
+                id = 'abcd1234cdef1234abcd1234cdef1234',
         )
         """
 

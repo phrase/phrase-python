@@ -55,6 +55,7 @@ class TestLocaleDownload(unittest.TestCase):
             )
         else :
             return LocaleDownload(
+                id = '',
         )
         """
 

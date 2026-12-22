@@ -46,6 +46,7 @@ class TestUser(unittest.TestCase):
             )
         else :
             return User(
+                id = '',
         )
         """
 

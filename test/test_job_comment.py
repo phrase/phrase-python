@@ -49,6 +49,7 @@ class TestJobComment(unittest.TestCase):
             )
         else :
             return JobComment(
+                id = '',
         )
         """
 

@@ -57,6 +57,7 @@ class TestStyleguideDetails(unittest.TestCase):
             )
         else :
             return StyleguideDetails(
+                id = '',
         )
         """
 

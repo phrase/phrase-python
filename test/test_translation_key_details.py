@@ -65,6 +65,7 @@ class TestTranslationKeyDetails(unittest.TestCase):
             )
         else :
             return TranslationKeyDetails(
+                id = '',
         )
         """
 

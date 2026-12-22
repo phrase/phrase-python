@@ -67,6 +67,7 @@ class TestMemberProjectDetail(unittest.TestCase):
             )
         else :
             return MemberProjectDetail(
+                id = '',
         )
         """
 

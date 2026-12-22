@@ -63,8 +63,7 @@ class ScreenshotMarker(object):
         self._translation_key = None
         self.discriminator = None
 
-        if id is not None:
-            self.id = id
+        self.id = id
         self.presentation = presentation
         if presentation_type is not None:
             self.presentation_type = presentation_type
@@ -93,6 +92,8 @@ class ScreenshotMarker(object):
         :param id: The id of this ScreenshotMarker.  # noqa: E501
         :type: str
         """
+        if self.local_vars_configuration.client_side_validation and id is None:  # noqa: E501
+            raise ValueError("Invalid value for `id`, must not be `None`")  # noqa: E501
 
         self._id = id
 

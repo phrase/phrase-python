@@ -54,6 +54,7 @@ class TestAutomationEvent(unittest.TestCase):
             )
         else :
             return AutomationEvent(
+                id = '',
         )
         """
 

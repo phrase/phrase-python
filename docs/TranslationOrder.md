@@ -3,7 +3,7 @@
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** |  | [optional] 
+**id** | **str** |  | 
 **name** | **str** |  | [optional] 
 **lsp** | **str** |  | [optional] 
 **amount_in_cents** | **int** |  | [optional] 

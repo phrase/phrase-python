@@ -3,7 +3,7 @@
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** |  | [optional] 
+**id** | **str** |  | 
 **name** | **str** |  | [optional] 
 **briefing** | **str** |  | [optional] 
 **due_date** | **datetime** |  | [optional] 

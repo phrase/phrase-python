@@ -3,7 +3,7 @@
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** | Unique code identifying the note. | [optional] 
+**id** | **str** | Unique code identifying the note. | 
 **body** | **str** | Markdown-formatted content of the note (max 65,535 characters). | [optional] 
 **created_at** | **datetime** |  | [optional] 
 **updated_at** | **datetime** |  | [optional] 

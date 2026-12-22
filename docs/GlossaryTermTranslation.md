@@ -3,7 +3,7 @@
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** |  | [optional] 
+**id** | **str** |  | 
 **locale_code** | **str** |  | [optional] 
 **content** | **str** |  | [optional] 
 **created_at** | **datetime** |  | [optional] 

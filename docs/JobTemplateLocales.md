@@ -3,7 +3,7 @@
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** |  | [optional] 
+**id** | **str** |  | 
 **job_template** | [**JobTemplatePreview**](JobTemplatePreview.md) |  | [optional] 
 **locale** | [**LocalePreviewGlobal**](LocalePreviewGlobal.md) |  | [optional] 
 **users** | [**List[LocaleUserPreview]**](LocaleUserPreview.md) |  | [optional] 

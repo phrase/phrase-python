@@ -60,6 +60,7 @@ class TestReleasePreview(unittest.TestCase):
             )
         else :
             return ReleasePreview(
+                id = '',
         )
         """
 

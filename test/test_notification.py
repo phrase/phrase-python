@@ -53,6 +53,7 @@ class TestNotification(unittest.TestCase):
             )
         else :
             return Notification(
+                id = '',
         )
         """
 

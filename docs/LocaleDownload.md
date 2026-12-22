@@ -3,7 +3,7 @@
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** |  | [optional] 
+**id** | **str** |  | 
 **status** | **str** | The status of the download request. Possible values are &#x60;processing&#x60;, &#x60;completed&#x60;, and &#x60;error&#x60;.  | [optional] 
 **result** | [**LocaleDownloadResult**](LocaleDownloadResult.md) |  | [optional] 
 **params** | [**LocaleDownloadParams**](LocaleDownloadParams.md) |  | [optional] 

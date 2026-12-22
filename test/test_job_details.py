@@ -72,6 +72,7 @@ class TestJobDetails(unittest.TestCase):
             )
         else :
             return JobDetails(
+                id = '',
         )
         """
 

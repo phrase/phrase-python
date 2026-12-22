@@ -44,6 +44,7 @@ class TestUserPreview(unittest.TestCase):
             )
         else :
             return UserPreview(
+                id = '',
         )
         """
 

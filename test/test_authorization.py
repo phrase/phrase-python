@@ -50,6 +50,7 @@ class TestAuthorization(unittest.TestCase):
             )
         else :
             return Authorization(
+                id = '',
         )
         """
 

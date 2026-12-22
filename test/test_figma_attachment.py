@@ -44,6 +44,7 @@ class TestFigmaAttachment(unittest.TestCase):
             )
         else :
             return FigmaAttachment(
+                id = '',
         )
         """
 

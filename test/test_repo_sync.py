@@ -60,6 +60,7 @@ class TestRepoSync(unittest.TestCase):
             )
         else :
             return RepoSync(
+                id = '',
         )
         """
 

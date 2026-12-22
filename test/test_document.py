@@ -44,6 +44,7 @@ class TestDocument(unittest.TestCase):
             )
         else :
             return Document(
+                id = '',
         )
         """
 

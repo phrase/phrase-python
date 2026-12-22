@@ -3,7 +3,7 @@
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** |  | [optional] 
+**id** | **str** |  | 
 **message** | **str** |  | [optional] 
 **has_replies** | **bool** |  | [optional] 
 **user** | [**UserPreview**](UserPreview.md) |  | [optional] 

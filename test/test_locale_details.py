@@ -68,6 +68,7 @@ class TestLocaleDetails(unittest.TestCase):
             )
         else :
             return LocaleDetails(
+                id = '',
         )
         """
 

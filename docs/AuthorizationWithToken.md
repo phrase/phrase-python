@@ -3,7 +3,7 @@
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** |  | [optional] 
+**id** | **str** |  | 
 **note** | **str** |  | [optional] 
 **token_last_eight** | **str** |  | [optional] 
 **hashed_token** | **str** |  | [optional] 

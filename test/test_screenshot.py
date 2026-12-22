@@ -47,6 +47,7 @@ class TestScreenshot(unittest.TestCase):
             )
         else :
             return Screenshot(
+                id = '',
         )
         """
 

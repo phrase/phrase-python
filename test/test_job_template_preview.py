@@ -42,6 +42,7 @@ class TestJobTemplatePreview(unittest.TestCase):
             )
         else :
             return JobTemplatePreview(
+                id = '',
         )
         """
 

@@ -82,6 +82,7 @@ This project contains all marketing strings.',
             )
         else :
             return ProjectDetails(
+                id = '',
         )
         """
 

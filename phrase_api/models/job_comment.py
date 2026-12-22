@@ -66,8 +66,7 @@ class JobComment(object):
         self._mentioned_users = None
         self.discriminator = None
 
-        if id is not None:
-            self.id = id
+        self.id = id
         if message is not None:
             self.message = message
         if job_id is not None:
@@ -99,6 +98,8 @@ class JobComment(object):
         :param id: The id of this JobComment.  # noqa: E501
         :type: str
         """
+        if self.local_vars_configuration.client_side_validation and id is None:  # noqa: E501
+            raise ValueError("Invalid value for `id`, must not be `None`")  # noqa: E501
 
         self._id = id
 

@@ -3,7 +3,7 @@
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** |  | [optional] 
+**id** | **str** |  | 
 **email** | **str** |  | [optional] 
 **username** | **str** |  | [optional] 
 **role** | **str** |  | [optional] 

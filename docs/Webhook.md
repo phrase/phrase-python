@@ -3,7 +3,7 @@
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** |  | [optional] 
+**id** | **str** |  | 
 **callback_url** | **str** |  | [optional] 
 **description** | **str** |  | [optional] 
 **events** | **List[str]** |  | [optional] 

@@ -53,6 +53,7 @@ class TestTeamDetail(unittest.TestCase):
             )
         else :
             return TeamDetail(
+                id = '',
         )
         """
 

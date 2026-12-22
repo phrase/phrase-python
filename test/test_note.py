@@ -46,6 +46,7 @@ This project contains all marketing strings.',
             )
         else :
             return Note(
+                id = 'abcd1234efgh5678',
         )
         """
 

@@ -42,6 +42,7 @@ class TestTranslationKeyLinkedKeyParent(unittest.TestCase):
             )
         else :
             return TranslationKeyLinkedKeyParent(
+                id = 'abc12345def67890abc12345def67890',
         )
         """
 

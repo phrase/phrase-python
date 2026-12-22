@@ -52,6 +52,7 @@ class TestComment(unittest.TestCase):
             )
         else :
             return Comment(
+                id = '',
         )
         """
 

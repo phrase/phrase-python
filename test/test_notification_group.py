@@ -44,6 +44,7 @@ class TestNotificationGroup(unittest.TestCase):
             )
         else :
             return NotificationGroup(
+                id = '',
         )
         """
 

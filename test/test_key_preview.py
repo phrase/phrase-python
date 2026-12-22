@@ -44,6 +44,7 @@ class TestKeyPreview(unittest.TestCase):
             )
         else :
             return KeyPreview(
+                id = '',
         )
         """
 

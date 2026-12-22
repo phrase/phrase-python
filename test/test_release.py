@@ -61,6 +61,7 @@ class TestRelease(unittest.TestCase):
             )
         else :
             return Release(
+                id = '',
         )
         """
 

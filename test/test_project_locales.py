@@ -49,6 +49,7 @@ class TestProjectLocales(unittest.TestCase):
             )
         else :
             return ProjectLocales(
+                id = '',
         )
         """
 

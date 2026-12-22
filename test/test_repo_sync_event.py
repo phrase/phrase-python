@@ -55,6 +55,7 @@ class TestRepoSyncEvent(unittest.TestCase):
             )
         else :
             return RepoSyncEvent(
+                id = '',
         )
         """
 

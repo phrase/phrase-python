@@ -64,6 +64,7 @@ class TestMember(unittest.TestCase):
             )
         else :
             return Member(
+                id = '',
         )
         """
 

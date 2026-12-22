@@ -60,8 +60,7 @@ class GlossaryTermTranslation(object):
         self._updated_at = None
         self.discriminator = None
 
-        if id is not None:
-            self.id = id
+        self.id = id
         if locale_code is not None:
             self.locale_code = locale_code
         if content is not None:
@@ -89,6 +88,8 @@ class GlossaryTermTranslation(object):
         :param id: The id of this GlossaryTermTranslation.  # noqa: E501
         :type: str
         """
+        if self.local_vars_configuration.client_side_validation and id is None:  # noqa: E501
+            raise ValueError("Invalid value for `id`, must not be `None`")  # noqa: E501
 
         self._id = id
 

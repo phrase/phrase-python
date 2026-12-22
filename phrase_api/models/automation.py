@@ -96,8 +96,7 @@ class Automation(object):
         self._updated_at = None
         self.discriminator = None
 
-        if id is not None:
-            self.id = id
+        self.id = id
         if name is not None:
             self.name = name
         if status is not None:
@@ -147,6 +146,8 @@ class Automation(object):
         :param id: The id of this Automation.  # noqa: E501
         :type: str
         """
+        if self.local_vars_configuration.client_side_validation and id is None:  # noqa: E501
+            raise ValueError("Invalid value for `id`, must not be `None`")  # noqa: E501
 
         self._id = id
 

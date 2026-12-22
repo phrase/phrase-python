@@ -3,7 +3,7 @@
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** |  | [optional] 
+**id** | **str** |  | 
 **presentation** | [**ScreenshotMarkerPresentation**](ScreenshotMarkerPresentation.md) |  | [optional] 
 **presentation_type** | **str** | Marker presentation style. The default value is &#x60;default&#x60;.  | [optional] 
 **created_at** | **datetime** |  | [optional] 

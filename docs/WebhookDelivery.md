@@ -3,7 +3,7 @@
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** |  | [optional] 
+**id** | **str** |  | 
 **webhook_id** | **str** |  | [optional] 
 **response_status_code** | **int** |  | [optional] 
 **delivered_at** | **datetime** |  | [optional] 

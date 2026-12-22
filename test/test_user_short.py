@@ -44,6 +44,7 @@ class TestUserShort(unittest.TestCase):
             )
         else :
             return UserShort(
+                id = '',
         )
         """
 

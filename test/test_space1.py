@@ -45,6 +45,7 @@ class TestSpace1(unittest.TestCase):
             )
         else :
             return Space1(
+                id = '',
         )
         """
 

@@ -48,6 +48,7 @@ class TestCurrentUser(unittest.TestCase):
             )
         else :
             return CurrentUser(
+                id = '',
         )
         """
 

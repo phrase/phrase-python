@@ -3,7 +3,7 @@
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** | Unique identifier of the automation event. | [optional] 
+**id** | **str** | Unique identifier of the automation event. | 
 **automation_id** | **str** | Identifier of the automation that produced this event. | [optional] 
 **state** | **str** | Outcome of the automation run. | [optional] 
 **triggered_by** | **str** | What caused the automation to run. | [optional] 

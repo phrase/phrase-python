@@ -55,6 +55,7 @@ class TestReleaseTrigger(unittest.TestCase):
             )
         else :
             return ReleaseTrigger(
+                id = '',
         )
         """
 

@@ -56,6 +56,7 @@ class TestDistributionDetails(unittest.TestCase):
             )
         else :
             return DistributionDetails(
+                id = '',
         )
         """
 

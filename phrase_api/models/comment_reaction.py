@@ -63,8 +63,7 @@ class CommentReaction(object):
         self._user = None
         self.discriminator = None
 
-        if id is not None:
-            self.id = id
+        self.id = id
         if emoji is not None:
             self.emoji = emoji
         if created_at is not None:
@@ -94,6 +93,8 @@ class CommentReaction(object):
         :param id: The id of this CommentReaction.  # noqa: E501
         :type: str
         """
+        if self.local_vars_configuration.client_side_validation and id is None:  # noqa: E501
+            raise ValueError("Invalid value for `id`, must not be `None`")  # noqa: E501
 
         self._id = id
 

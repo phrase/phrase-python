@@ -51,6 +51,7 @@ class TestAccountDetails(unittest.TestCase):
             )
         else :
             return AccountDetails(
+                id = '',
         )
         """
 

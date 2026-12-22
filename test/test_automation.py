@@ -63,6 +63,7 @@ class TestAutomation(unittest.TestCase):
             )
         else :
             return Automation(
+                id = '',
         )
         """
 

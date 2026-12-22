@@ -3,7 +3,7 @@
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** |  | [optional] 
+**id** | **str** |  | 
 **message** | **str** |  | [optional] 
 **job_id** | **str** |  | [optional] 
 **user** | [**UserPreview**](UserPreview.md) |  | [optional] 

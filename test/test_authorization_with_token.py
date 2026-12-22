@@ -51,6 +51,7 @@ class TestAuthorizationWithToken(unittest.TestCase):
             )
         else :
             return AuthorizationWithToken(
+                id = '',
         )
         """
 

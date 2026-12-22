@@ -42,6 +42,7 @@ class TestStyleguidePreview(unittest.TestCase):
             )
         else :
             return StyleguidePreview(
+                id = '',
         )
         """
 

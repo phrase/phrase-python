@@ -51,6 +51,7 @@ class TestGlossary(unittest.TestCase):
             )
         else :
             return Glossary(
+                id = '',
         )
         """
 

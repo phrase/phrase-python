@@ -45,6 +45,7 @@ class TestProjectShort(unittest.TestCase):
             )
         else :
             return ProjectShort(
+                id = '',
         )
         """
 

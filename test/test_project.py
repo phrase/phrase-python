@@ -51,6 +51,7 @@ class TestProject(unittest.TestCase):
             )
         else :
             return Project(
+                id = '',
         )
         """
 

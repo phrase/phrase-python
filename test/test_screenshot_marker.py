@@ -50,6 +50,7 @@ class TestScreenshotMarker(unittest.TestCase):
             )
         else :
             return ScreenshotMarker(
+                id = '',
         )
         """
 

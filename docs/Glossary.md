@@ -3,7 +3,7 @@
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **str** |  | [optional] 
+**id** | **str** |  | 
 **name** | **str** |  | [optional] 
 **terms_count** | **int** | Number of terms in the glossary. | [optional] 
 **projects** | [**List[ProjectShort]**](ProjectShort.md) |  | [optional] 

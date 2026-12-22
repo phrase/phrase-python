@@ -58,6 +58,7 @@ class TestTranslation(unittest.TestCase):
             )
         else :
             return Translation(
+                id = '',
         )
         """
 

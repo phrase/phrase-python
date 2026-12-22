@@ -53,6 +53,7 @@ class TestGlossaryTerm(unittest.TestCase):
             )
         else :
             return GlossaryTerm(
+                id = '',
         )
         """
 

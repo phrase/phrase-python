@@ -45,7 +45,7 @@ class TestProjectUpdateParameters(unittest.TestCase):
                 shares_translation_memory = True, 
                 tm_ids = ["abcd1234cdef1234abcd1234cdef1234"], 
                 term_base_ids = ["abcd1234cdef1234abcd1234cdef1234"], 
-                project_image = '[B@5314d9b0', 
+                project_image = '[B@386aa805', 
                 remove_project_image = False, 
                 workflow = 'review', 
                 machine_translation_enabled = True, 
